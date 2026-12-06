@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HJV4YG58MW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HJV4YG58MW');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Used construction machinery direct from a source factory in China. Excavators, wheel loaders, bulldozers and more. Distributors wanted in Africa, Southeast Asia and worldwide.">
+<link rel="icon" href="data:,">
+<title>Used Machinery — Source Factory Direct Sales</title>
+<style>
+/* self-hosted fonts: Barlow + Barlow Condensed (latin subset, OFL) */
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/barlow-400.woff2") format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/barlow-500.woff2") format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/barlow-600.woff2") format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/barlow-700.woff2") format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/barlow-condensed-500.woff2") format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/barlow-condensed-600.woff2") format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/barlow-condensed-700.woff2") format("woff2")}
+:root{
+  --bg:#f4f4f1; --surface:#ffffff; --surface2:#ececea; --ink:#191a1c; --ink2:#4c4f55;
+  --line:#d9d9d2; --amber:#f5a800; --amber-dark:#c07f00; --dark:#17181a; --dark2:#232428;
+  --wa:#1faa55; --wa-dark:#178a44; --fb:#1877f2; --fb-dark:#0f5fd0;
+  --shadow:0 10px 30px rgba(20,20,20,.12);
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#131416; --surface:#1e1f22; --surface2:#26272b; --ink:#f2f2ee; --ink2:#b9bcc2;
+  --line:#34363b; --shadow:0 10px 30px rgba(0,0,0,.5);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow","Barlow",sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;min-height:44px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:60;background:var(--dark);color:#f5f5f2;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.topbar-in{display:flex;align-items:center;gap:14px;max-width:1180px;margin:0 auto;padding:10px 18px}
+.brand{font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.brand em{font-style:normal;color:var(--amber)}
+.topbar nav{display:flex;gap:2px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+.topbar nav::-webkit-scrollbar{display:none}
+.topbar nav a{color:#e8e8e2;text-decoration:none;font-size:15px;font-weight:600;padding:10px 10px;white-space:nowrap;border-radius:6px}
+.topbar nav a:hover{background:var(--dark2);color:#fff}
+.top-wa{background:var(--wa);color:#fff!important;border-radius:8px}
+
+/* hero */
+.hero{position:relative;background:var(--dark);color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;opacity:.94}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,12,.84) 0%,rgba(10,10,12,.58) 55%,rgba(10,10,12,.18) 100%)}
+.hero-in{position:relative;display:flex;align-items:center;min-height:min(68vh,600px);padding:54px 0}
+.hero-copy{max-width:640px;padding:24px 0}
+.hero-copy .kicker{display:inline-block;background:var(--amber);color:#161616;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:4px;margin-bottom:16px}
+.hero-copy h1{font-size:clamp(38px,6.2vw,64px);line-height:1.02;font-weight:700}
+.hero-copy h1 span{color:var(--amber)}
+.hero-copy p{font-size:clamp(17px,2.4vw,21px);color:#e9e9e4;max-width:520px;margin:16px 0 24px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:16px;padding:12px 20px;border-radius:9px;border:0;min-height:48px}
+.btn-amber{background:var(--amber);color:#171717}
+.btn-amber:hover{background:#ffb91f}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-fb{background:var(--fb);color:#fff}
+.btn-fb:hover{background:var(--fb-dark)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-mail{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+
+/* contact strip */
+.contact-strip{background:var(--dark);color:#f2f2ee}
+.contact-in{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;padding:16px 0}
+.contact-in .ci{display:flex;align-items:center;gap:9px;font-size:16px}
+.contact-in .ci b{font-size:17px}
+.contact-in .spacer{flex:1}
+.mini-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:8px;color:#fff;min-height:44px}
+.mini-wa{background:var(--wa)} .mini-fb{background:var(--fb)}
+
+/* sections */
+section.block{padding:44px 0 8px}
+.section-title{font-size:clamp(28px,4vw,38px);font-weight:700}
+.section-note{color:var(--ink2);margin:6px 0 20px;max-width:720px}
+.intro-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:26px;align-items:start}
+.intro-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:var(--shadow)}
+.intro-card h2{font-size:30px;margin-bottom:10px}
+.intro-card p{margin:0 0 12px;color:var(--ink)}
+.intro-card p:last-child{margin-bottom:0}
+.points{list-style:none;margin:14px 0 0;padding:0}
+.points li{padding:8px 0;padding-inline-start:30px;position:relative;border-top:1px solid var(--line)}
+.points li::before{content:"";position:absolute;inset-inline-start:2px;top:15px;width:14px;height:8px;border-left:4px solid var(--amber);border-bottom:4px solid var(--amber);transform:rotate(-45deg)}
+.dist-card{background:var(--dark);color:#f2f2ee;border-radius:14px;padding:26px}
+.dist-card h2{font-size:28px;color:#fff}
+.dist-card h2 span{color:var(--amber)}
+.dist-card p{color:#d8d8d2}
+.dist-card .btn{margin:6px 8px 0 0}
+
+/* category cards */
+.cat-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.cat-card{background:var(--surface);border:1px solid var(--line);border-inline-start:6px solid var(--amber);border-radius:10px;padding:18px 20px;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease}
+.cat-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.cat-card h3{font-size:24px}
+.cat-card p{margin:2px 0 0;color:var(--ink2);font-size:15px}
+
+/* chip bar */
+.chipbar{position:sticky;top:64px;z-index:55;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px;min-height:44px}
+.chip.is-active{background:var(--dark);color:#fff;border-color:var(--dark)}
+.searchrow{margin-top:10px}
+.searchrow input{width:100%;padding:12px 16px;font-size:16px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-height:48px}
+
+/* machine grid */
+.cat-section{padding:34px 0 6px;scroll-margin-top:200px}
+.cat-head{display:flex;align-items:baseline;gap:14px;border-bottom:3px solid var(--amber);padding-bottom:8px;margin-bottom:18px}
+.cat-head h2{font-size:clamp(26px,3.6vw,34px)}
+.cat-head .count{color:var(--ink2);font-weight:600;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(20,20,20,.05)}
+.card-open{display:block;width:100%;text-align:start;background:none;border:0;padding:0;color:inherit}
+.card .photo{aspect-ratio:4/3;overflow:hidden;background:var(--surface2)}
+.card .photo img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .photo img{transform:scale(1.05)}
+.nophoto{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,var(--surface2),var(--surface2) 14px,var(--surface) 14px,var(--surface) 28px)}
+.nophoto-inner{text-align:center;padding:16px}
+.nophoto-title{display:block;font-family:"Barlow Condensed",sans-serif;font-size:22px;text-transform:uppercase;color:var(--ink2)}
+.nophoto-sub{display:block;font-size:14px;color:var(--ink2)}
+.card .info{padding:14px 16px 16px}
+.card .info h3{font-size:23px;line-height:1.1}
+.card .type{margin:3px 0 0;color:var(--ink2);font-size:15px}
+.card .cls{margin:2px 0 0;font-weight:700;color:var(--amber-dark);font-size:15px}
+@media (prefers-color-scheme: dark){.card .cls{color:var(--amber)}}
+.details-link{display:inline-block;margin-top:9px;font-weight:700;font-size:15px;color:var(--ink)}
+.no-results{display:none;text-align:center;color:var(--ink2);padding:30px 0;font-size:17px}
+
+/* wanwa + distributor */
+.wanwa-band{background:var(--dark);color:#eee;border-radius:16px;padding:30px;margin-top:44px}
+.wanwa-band h2{font-size:34px;color:#fff}
+.wanwa-band h2 span{color:var(--amber)}
+.wanwa-band p{color:#cfcfc8;max-width:760px}
+.wanwa-band .grid{margin-top:18px}
+.wanwa-band .card{background:var(--dark2);border-color:#3a3b40;color:#f2f2ee}
+.wanwa-band .card .type,.wanwa-band .nophoto-sub,.wanwa-band .nophoto-title{color:#b9bcc2}
+.wanwa-band .details-link{color:#fff}
+.wanwa-band .nophoto{background:repeating-linear-gradient(45deg,#26272b,#26272b 14px,#2e2f34 14px,#2e2f34 28px)}
+
+/* footer */
+footer{background:var(--dark);color:#dcdcd6;margin-top:56px}
+.foot-in{padding:38px 0 30px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h2{color:#fff;font-size:26px}
+footer h3{color:#fff;font-size:20px;margin-bottom:10px}
+footer p{margin:6px 0;color:#c9c9c2;font-size:15.5px}
+footer a{color:#fff}
+.foot-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.foot-bottom{border-top:1px solid #33343a;padding:16px 0 22px;font-size:14px;color:#9a9a94;display:flex;flex-wrap:wrap;gap:8px 22px}
+
+/* floating buttons */
+.wa-float{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:80;display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:13px 20px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.wa-float:hover{background:var(--wa-dark)}
+
+.card .photo,.modal-photo{position:relative}
+.ref-badge{position:absolute;bottom:8px;inset-inline-start:8px;background:rgba(15,15,16,.82);color:#fff;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;letter-spacing:.02em;pointer-events:none}
+.ref-note{margin:0 0 14px;padding:10px 14px;background:rgba(245,168,0,.14);border:1px solid rgba(245,168,0,.45);border-radius:10px;font-size:15px}
+/* modal */
+.modal-back{position:fixed;inset:0;background:rgba(8,8,10,.72);z-index:90;display:none;align-items:flex-end;justify-content:center}
+.modal-back.open{display:flex}
+.modal{background:var(--surface);color:var(--ink);width:100%;max-width:860px;max-height:92vh;overflow:auto;border-radius:16px 16px 0 0}
+@media(min-width:720px){.modal-back{align-items:center;padding:22px}.modal{border-radius:16px}}
+.modal-photo{background:var(--surface2)}
+.modal-photo img{width:100%;max-height:52vh;object-fit:cover}
+.modal-photo .nophoto{min-height:220px}
+.modal-body{padding:22px 24px 26px}
+.modal-body h2{font-size:34px;line-height:1.05}
+.modal-body .type{color:var(--ink2);margin:2px 0 14px}
+.spec-table{width:100%;border-collapse:collapse;margin-bottom:20px}
+.spec-table td{padding:10px 12px;border:1px solid var(--line);font-size:16px}
+.spec-table td:first-child{width:34%;font-weight:700;background:var(--surface2)}
+.modal-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.wa-number{width:100%;margin:4px 0 0;font-weight:600;color:var(--ink2)}
+.modal-close{position:sticky;top:0;float:right;margin:10px;background:var(--dark);color:#fff;border:0;border-radius:999px;width:44px;height:44px;font-size:20px;line-height:1;z-index:2}
+
+@media(max-width:820px){
+  .intro-grid{grid-template-columns:1fr}
+  .foot-in{grid-template-columns:1fr}
+  .topbar nav a:not(.top-wa){display:none}
+  .hero img{position:static;height:38vh;opacity:1;object-position:68% 50%}
+  .hero-shade{display:none}
+  .hero-in{position:static;min-height:0;padding:0;background:var(--dark)}
+  .hero-copy{padding:22px 0 26px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .card .photo img,.cat-card{transition:none}
+}
+
+/* language switcher */
+.langsel{background:var(--dark2);color:#f5f5f2;border:1px solid #45464c;border-radius:8px;padding:9px 8px;font:inherit;font-size:15px;font-weight:600;min-height:44px;max-width:150px}
+.langsel:focus{outline:2px solid var(--amber);outline-offset:1px}
+/* RTL adjustments */
+[dir="rtl"] .hero-shade{background:linear-gradient(270deg,rgba(10,10,12,.82) 0%,rgba(10,10,12,.55) 55%,rgba(10,10,12,.15) 100%)}
+[dir="rtl"] .modal-close{float:left}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .kicker,html[lang="ar"] .brand,html[lang="ar"] .nophoto-title,html[lang="ar"] .chip,html[lang="ar"] .btn,html[lang="ar"] .langsel{letter-spacing:0}
+@media(max-width:520px){.langsel{max-width:106px;font-size:14px}}
+
+/* ===== polish pass: refined surfaces, rhythm and affordances ===== */
+::selection{background:var(--amber);color:#161616}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.topbar{box-shadow:0 2px 14px rgba(0,0,0,.25),inset 0 -2px 0 var(--amber)}
+.brand-tag{font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--amber);border:1.5px solid rgba(245,168,0,.75);border-radius:6px;padding:4px 8px;white-space:nowrap}
+@media(max-width:680px){.brand-tag{display:none}}
+
+.btn{border-radius:10px;box-shadow:0 3px 10px rgba(10,10,10,.16);transition:background .15s ease,transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.28)}
+.hstat{display:flex;flex-direction:column;gap:1px}
+.hstat b{font-family:"Barlow Condensed",sans-serif;font-size:33px;line-height:1;font-weight:700;color:var(--amber)}
+.hstat span{font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#dcdcd4}
+html[lang="ar"] .hstat span{letter-spacing:0}
+section.block{padding-top:54px}
+.section-title{position:relative;padding-bottom:13px}
+.section-title::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:58px;height:4px;border-radius:2px;background:var(--amber)}
+.section-note{margin-top:12px}
+.intro-card,.dist-card{border-radius:16px}
+.dist-card{border:1px solid #33343a}
+.cat-card{position:relative;overflow:hidden;border-inline-start:1px solid var(--line);border-radius:12px;padding:22px 20px 18px}
+.cat-card::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:var(--amber)}
+.cat-card p{display:inline-block;margin-top:9px;background:var(--surface2);border-radius:999px;padding:3px 11px;font-size:14px;font-weight:600;color:var(--ink2)}
+.chips{-webkit-mask-image:linear-gradient(90deg,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,#000 93%,transparent 100%)}
+[dir="rtl"] .chips{-webkit-mask-image:linear-gradient(270deg,#000 93%,transparent 100%);mask-image:linear-gradient(270deg,#000 93%,transparent 100%)}
+.chip{transition:background .15s ease,border-color .15s ease,color .15s ease}
+.chip:hover{border-color:var(--amber-dark)}
+.searchrow input{padding-inline-start:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23777777' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20.5 20.5 16.7 16.7'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 15px center;background-size:19px}
+[dir="rtl"] .searchrow input{background-position:right 15px center}
+.searchrow input:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(245,168,0,.28)}
+.cat-head{position:relative;border-bottom:2px solid var(--line)}
+.cat-head::after{content:"";position:absolute;bottom:-2px;inset-inline-start:0;width:76px;height:2px;background:var(--amber)}
+.cat-head .count{background:var(--surface2);border-radius:999px;padding:3px 11px;font-size:14px}
+.grid{gap:18px}
+.card{border-radius:14px;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .cls{display:inline-block;margin-top:7px;background:rgba(245,168,0,.15);border-radius:999px;padding:2px 11px;font-size:14px}
+.details-link{color:var(--amber-dark)}
+@media (prefers-color-scheme: dark){.details-link{color:var(--amber)}}
+.card:hover .details-link{text-decoration:underline;text-underline-offset:3px}
+.card-open:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
+.nophoto{background:var(--surface2)}
+.nophoto-inner::before{content:"";display:block;width:46px;height:46px;margin:0 auto 9px;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a8d93' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z'/%3E%3Ccircle cx='12' cy='13.5' r='3.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.wanwa-band .nophoto{background:#26272b}
+footer{border-top:4px solid var(--amber)}
+.foot-mark{color:var(--amber);font-weight:700;letter-spacing:.06em}
+.modal{border-top:4px solid var(--amber)}
+.spec-table td{padding:12px 14px}
+.wa-float{transition:background .15s ease,transform .15s ease}
+.wa-float:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion: reduce){.btn,.card,.wa-float,.chip{transition:none}}
+
+/* ===== layout fixes: anchor offsets, mobile chip wrap, compact float, wanwa band ===== */
+section.block[id]{scroll-margin-top:200px}
+.wanwa-stats{display:flex;flex-wrap:wrap;gap:12px 38px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.22)}
+.wanwa-band .hero-cta{margin-top:24px}
+@media(max-width:820px){
+  .chipbar{position:static}
+  .chips{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none}
+  .cat-section,section.block[id]{scroll-margin-top:84px}
+}
+@media(max-width:640px){
+  .wa-float{width:58px;height:58px;min-height:58px;padding:0;justify-content:center;border-radius:50%}
+  .wa-float span{display:none}
+  .wa-float svg{width:27px;height:27px}
+}
+
+/* ===== premium pass: elevated finish (presentation only — no copy, image or data changes) ===== */
+:root{--shadow:0 16px 38px rgba(18,18,20,.14);--shadow-sm:0 4px 16px rgba(18,18,20,.07)}
+@media (prefers-color-scheme: dark){:root{--shadow-sm:0 4px 16px rgba(0,0,0,.45)}}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.topbar{background:linear-gradient(180deg,#1f2023,#131416)}
+.brand{letter-spacing:.06em}
+.hero{border-bottom:3px solid var(--amber)}
+.hero-shade{background:linear-gradient(90deg,rgba(8,8,10,.88) 0%,rgba(8,8,10,.62) 52%,rgba(8,8,10,.16) 100%),linear-gradient(0deg,rgba(8,8,10,.5) 0%,rgba(8,8,10,0) 42%)}
+@media(max-width:820px){.hero-shade{display:none}}
+.hero-copy .kicker{box-shadow:0 5px 16px rgba(245,168,0,.38);border-radius:5px}
+.hero-copy p{color:#efeee8}
+.hstat b{font-size:37px;font-variant-numeric:tabular-nums}
+.hstat span{color:#e3e2d9}
+.btn-amber{box-shadow:0 7px 20px rgba(245,168,0,.34)}
+.btn-wa{box-shadow:0 7px 20px rgba(31,170,85,.3)}
+.contact-strip{border-bottom:1px solid #2c2d31}
+section.block{padding-top:58px}
+.section-title{letter-spacing:.015em}
+.intro-card{box-shadow:var(--shadow-sm)}
+.dist-card{background:linear-gradient(155deg,#212226,#131416);box-shadow:var(--shadow)}
+.cat-card{box-shadow:var(--shadow-sm)}
+.cat-card:hover{box-shadow:var(--shadow)}
+.card{box-shadow:var(--shadow-sm)}
+.card .info{padding:16px 18px 18px}
+.card .info h3{font-size:24px}
+.card .type{margin-top:4px}
+.chip.is-active{box-shadow:0 4px 12px rgba(15,15,16,.22)}
+.wanwa-band{background:linear-gradient(155deg,#212226,#131416);box-shadow:var(--shadow)}
+.spec-table td:first-child{letter-spacing:.015em}
+.modal{box-shadow:0 24px 60px rgba(0,0,0,.45)}
+footer{background:#0f1012}
+.foot-bottom{border-top-color:#2a2b30}
+@media (prefers-reduced-motion: reduce){.btn-amber,.btn-wa{box-shadow:0 3px 10px rgba(10,10,10,.16)}}
+</style>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand">Used <em>Machinery</em></span>
+    <span class="brand-tag">HYGJ·CN</span>
+    <nav>
+      <a href="#excavators" data-i18n="cat_excavators">Excavators</a>
+      <a href="#wheel-loaders" data-i18n="nav_loaders">Loaders</a>
+      <a href="#bulldozers" data-i18n="cat_bulldozers">Bulldozers</a>
+      <a href="#motor-graders" data-i18n="nav_graders">Graders</a>
+      <a href="#backhoe-loaders" data-i18n="nav_backhoes">Backhoes</a>
+      <a href="#skid-steers" data-i18n="nav_skid">Skid-Steers</a>
+      <a href="#howo-trucks" data-i18n="cat_howo_trucks">HOWO Trucks</a><a href="#wanwa" data-i18n="nav_factory">Factory Supply</a>
+      <a class="top-wa" href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+    <select id="langSel" class="langsel" aria-label="Language">
+      <option value="en">English</option>
+      <option value="fr">Français</option>
+      <option value="es">Español</option>
+      <option value="pt">Português</option>
+      <option value="ar">العربية</option>
+      <option value="id">Bahasa Indonesia</option>
+      <option value="zh">中文</option>
+    </select>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="assets/cat-395.jpg" alt="Caterpillar 395 excavator at our yard in China">
+  <div class="hero-shade"></div>
+  <div class="hero-in"><div class="wrap" style="width:100%">
+    <div class="hero-copy">
+      <span class="kicker" data-i18n="hero_kicker">Source Factory · China</span>
+      <h1 id="heroH1">Used Construction Machinery, <span>Factory-Direct</span></h1>
+      <p data-i18n="hero_p">Quality-checked used excavators, loaders, dozers and more — supplied straight from our factory yard in China to ports worldwide.</p>
+      <div class="hero-cta">
+        <a class="btn btn-amber" href="#catalog" id="browseBtn">Browse 61 Machines</a>
+        <a class="btn btn-wa" href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg> <span data-i18n="btn_chat">Chat on WhatsApp</span></a>
+        <a class="btn btn-fb" href="https://www.facebook.com/1124287920773369" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4z"/></svg> <span data-i18n="btn_fb_ours">Our Facebook Page</span></a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b>61</b><span data-i18n="stat_machines">Machines</span></div>
+        <div class="hstat"><b>9</b><span data-i18n="stat_categories">Categories</span></div>
+        <div class="hstat"><b>12</b><span data-i18n="stat_brands">Brands</span></div>
+        <div class="hstat"><b>7</b><span data-i18n="stat_languages">Languages</span></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<div class="contact-strip"><div class="wrap contact-in">
+  <span class="ci"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg> WhatsApp: <b>+86 139 2340 2911</b></span>
+  <span class="ci"><span data-i18n="email_label">✉ Email:</span> <b>quangkhaitq1@gmail.com</b></span>
+  <span class="spacer"></span>
+  <a class="mini-btn mini-wa" href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg> <span data-i18n="wa_us">WhatsApp Us</span></a>
+  <a class="mini-btn mini-fb" href="https://www.facebook.com/1124287920773369" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4z"/></svg> <span data-i18n="follow_fb">Follow on Facebook</span></a>
+</div></div>
+
+<main class="wrap">
+
+  <section class="block" id="about">
+    <div class="intro-grid">
+      <div class="intro-card">
+        <h2 data-i18n="about_h2">About Our Factory</h2>
+        <p data-i18n="about_p1">We are a <b>source factory in China for used construction machinery</b> — excavators first, plus wheel loaders, bulldozers, motor graders, backhoe loaders, dump trucks, rollers and skid-steer loaders. Every machine is selected and checked at our own yard before it is offered for export.</p>
+        <p data-i18n="about_p2">Buying from the source means <b>factory-direct prices</b> with no middlemen, and brand quality you can rely on: Caterpillar, SANY, Komatsu and XCMG. Tell us the model and quantity you need — custom quantities can be arranged — and we will prepare the machine, photos and export documents for your port.</p>
+        <ul class="points">
+          <li data-i18n="point1">Source factory — no middlemen, factory-direct prices</li>
+          <li data-i18n="point2">Full machine checks and real yard photos before shipment</li>
+          <li data-i18n="point3">Export packing and shipping arranged to your port</li>
+          <li data-i18n="point4">Fast reply on WhatsApp — send us any model you are looking for</li>
+        </ul>
+      </div>
+      <div class="dist-card" id="distributor-card">
+        <h2 id="distH2">Become a <span>Distributor</span></h2>
+        <p data-i18n="dist_p">We are looking for distributors in <b>Africa, Southeast Asia and other regions</b> for long-term cooperation. If you sell or rent construction machinery in your market, talk to us about steady supply at factory prices.</p>
+        <a class="btn btn-wa" href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg> <span data-i18n="btn_chat">Chat on WhatsApp</span></a>
+        <a class="btn btn-fb" href="https://www.facebook.com/1124287920773369" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4z"/></svg> <span data-i18n="fb_page_btn">Facebook Page</span></a>
+        <a class="btn btn-ghost" id="distMailBtn" href="mailto:quangkhaitq1@gmail.com?subject=Distributor%20cooperation%20enquiry" data-i18n="email_us_btn">Email Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="section-title" data-i18n="featured_h2">Featured Machines</h2>
+    <p class="section-note" data-i18n="featured_note">Our most requested models — tap any machine for full details and a direct chat with us.</p>
+    <div class="grid"><article class="card" data-name="caterpillar 374 excavator 74 ton" data-slug="cat-374"><button class="card-open" type="button" data-open="cat-374" aria-label="View details of Caterpillar 374"><div class="photo"><img src="assets/cat-374.jpg" alt="Caterpillar 374" loading="lazy"></div><div class="info"><h3>Caterpillar 374</h3><p class="type">Excavator</p><p class="cls">74 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 395 excavator 95 ton" data-slug="cat-395"><button class="card-open" type="button" data-open="cat-395" aria-label="View details of Caterpillar 395"><div class="photo"><img src="assets/cat-395.jpg" alt="Caterpillar 395" loading="lazy"></div><div class="info"><h3>Caterpillar 395</h3><p class="type">Excavator</p><p class="cls">95 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 336d excavator 36 ton" data-slug="cat-336d"><button class="card-open" type="button" data-open="cat-336d" aria-label="View details of Caterpillar 336D"><div class="photo"><img src="assets/cat-336d.jpg" alt="Caterpillar 336D" loading="lazy"></div><div class="info"><h3>Caterpillar 336D</h3><p class="type">Excavator</p><p class="cls">36 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 330d excavator 30 ton" data-slug="cat-330d"><button class="card-open" type="button" data-open="cat-330d" aria-label="View details of Caterpillar 330D"><div class="photo"><img src="assets/cat-330d.jpg" alt="Caterpillar 330D" loading="lazy"></div><div class="info"><h3>Caterpillar 330D</h3><p class="type">Excavator</p><p class="cls">30 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="sany sy215c excavator 21.5 ton" data-slug="sany-sy215c"><button class="card-open" type="button" data-open="sany-sy215c" aria-label="View details of SANY SY215C"><div class="photo"><img src="assets/sany-sy215c.jpg" alt="SANY SY215C" loading="lazy"></div><div class="info"><h3>SANY SY215C</h3><p class="type">Excavator</p><p class="cls">21.5 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="komatsu pc200 excavator 20 ton" data-slug="komatsu-pc200"><button class="card-open" type="button" data-open="komatsu-pc200" aria-label="View details of Komatsu PC200"><div class="photo"><img src="assets/komatsu-pc200.jpg" alt="Komatsu PC200" loading="lazy"></div><div class="info"><h3>Komatsu PC200</h3><p class="type">Excavator</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article></div>
+  </section>
+
+  <section class="block">
+    <h2 class="section-title" data-i18n="browse_h2">Browse by Category</h2>
+    <p class="section-note" id="browseNote">61 machines in 9 categories. Pick a category to jump straight to it.</p>
+    <div class="cat-cards"><a class="cat-card" href="#excavators"><h3 data-i18n="cat_excavators">Excavators</h3><p>26 machines available</p></a><a class="cat-card" href="#wheel-loaders"><h3 data-i18n="cat_wheel_loaders">Wheel Loaders</h3><p>5 machines available</p></a><a class="cat-card" href="#bulldozers"><h3 data-i18n="cat_bulldozers">Bulldozers</h3><p>5 machines available</p></a><a class="cat-card" href="#motor-graders"><h3 data-i18n="cat_motor_graders">Motor Graders</h3><p>3 machines available</p></a><a class="cat-card" href="#backhoe-loaders"><h3 data-i18n="cat_backhoe_loaders">Backhoe Loaders</h3><p>7 machines available</p></a><a class="cat-card" href="#dump-trucks"><h3 data-i18n="cat_dump_trucks">Dump Trucks</h3><p>3 machines available</p></a><a class="cat-card" href="#howo-trucks"><h3 data-i18n="cat_howo_trucks">HOWO Trucks</h3><p>2 machines available</p></a><a class="cat-card" href="#rollers"><h3 data-i18n="cat_rollers">Rollers</h3><p>2 machines available</p></a><a class="cat-card" href="#skid-steers"><h3 data-i18n="cat_skid_steers">Skid-Steer Loaders</h3><p>9 machines available</p></a></div>
+  </section>
+
+  <div id="catalog"></div>
+  <div class="chipbar">
+    <div class="chips" id="chips"><button class="chip is-active" type="button" data-target="top">All Machines</button><button class="chip" type="button" data-target="excavators">Excavators (26)</button><button class="chip" type="button" data-target="wheel-loaders">Wheel Loaders (5)</button><button class="chip" type="button" data-target="bulldozers">Bulldozers (5)</button><button class="chip" type="button" data-target="motor-graders">Motor Graders (3)</button><button class="chip" type="button" data-target="backhoe-loaders">Backhoe Loaders (7)</button><button class="chip" type="button" data-target="dump-trucks">Dump Trucks (3)</button><button class="chip" type="button" data-target="howo-trucks">HOWO Trucks (2)</button><button class="chip" type="button" data-target="rollers">Rollers (2)</button><button class="chip" type="button" data-target="skid-steers">Skid-Steer Loaders (9)</button><button class="chip" type="button" data-target="wanwa">Factory Supply</button><button class="chip" type="button" data-target="distributor">Distributors</button></div>
+    <div class="searchrow"><input type="search" id="search" placeholder="Search a model — e.g. 336D, SY215C, PC200…" aria-label="Search machines by model"></div>
+  </div>
+  <p class="no-results" id="noResults"><span data-i18n="noresults_1">No machines match your search. Try another model, or </span><a href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener"><span data-i18n="noresults_link">ask us on WhatsApp</span></a><span data-i18n="noresults_2"> — we may have it in the yard.</span></p>
+
+  <section class="cat-section" id="excavators"><div class="cat-head"><h2 data-i18n="cat_excavators">Excavators</h2><span class="count">26 machines</span></div><div class="grid"><article class="card" data-name="caterpillar 320d excavator 20 ton" data-slug="cat-320d"><button class="card-open" type="button" data-open="cat-320d" aria-label="View details of Caterpillar 320D"><div class="photo"><img src="assets/cat-320d.jpg" alt="Caterpillar 320D" loading="lazy"></div><div class="info"><h3>Caterpillar 320D</h3><p class="type">Excavator</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 330d excavator 30 ton" data-slug="cat-330d"><button class="card-open" type="button" data-open="cat-330d" aria-label="View details of Caterpillar 330D"><div class="photo"><img src="assets/cat-330d.jpg" alt="Caterpillar 330D" loading="lazy"></div><div class="info"><h3>Caterpillar 330D</h3><p class="type">Excavator</p><p class="cls">30 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 336d excavator 36 ton" data-slug="cat-336d"><button class="card-open" type="button" data-open="cat-336d" aria-label="View details of Caterpillar 336D"><div class="photo"><img src="assets/cat-336d.jpg" alt="Caterpillar 336D" loading="lazy"></div><div class="info"><h3>Caterpillar 336D</h3><p class="type">Excavator</p><p class="cls">36 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 374 excavator 74 ton" data-slug="cat-374"><button class="card-open" type="button" data-open="cat-374" aria-label="View details of Caterpillar 374"><div class="photo"><img src="assets/cat-374.jpg" alt="Caterpillar 374" loading="lazy"></div><div class="info"><h3>Caterpillar 374</h3><p class="type">Excavator</p><p class="cls">74 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 375 excavator 75 ton" data-slug="cat-375"><button class="card-open" type="button" data-open="cat-375" aria-label="View details of Caterpillar 375"><div class="photo"><img src="assets/cat-375.jpg" alt="Caterpillar 375" loading="lazy"></div><div class="info"><h3>Caterpillar 375</h3><p class="type">Excavator</p><p class="cls">75 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 390d excavator 90 ton" data-slug="cat-390d-lme-wei"><button class="card-open" type="button" data-open="cat-390d-lme-wei" aria-label="View details of Caterpillar 390D"><div class="photo"><img src="assets/cat-390d-lme-wei.jpg" alt="Caterpillar 390D" loading="lazy"></div><div class="info"><h3>Caterpillar 390D</h3><p class="type">Excavator</p><p class="cls">90 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 390d — unit 2 excavator 90 ton" data-slug="cat-390d-xu"><button class="card-open" type="button" data-open="cat-390d-xu" aria-label="View details of Caterpillar 390D — Unit 2"><div class="photo"><img src="assets/cat-390d-xu.jpg" alt="Caterpillar 390D — Unit 2" loading="lazy"></div><div class="info"><h3>Caterpillar 390D — Unit 2</h3><p class="type">Excavator</p><p class="cls">90 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 390f excavator 90 ton" data-slug="cat-390f-l-xu"><button class="card-open" type="button" data-open="cat-390f-l-xu" aria-label="View details of Caterpillar 390F"><div class="photo"><img src="assets/cat-390f-l-xu.jpg" alt="Caterpillar 390F" loading="lazy"></div><div class="info"><h3>Caterpillar 390F</h3><p class="type">Excavator</p><p class="cls">90 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 395 excavator 95 ton" data-slug="cat-395"><button class="card-open" type="button" data-open="cat-395" aria-label="View details of Caterpillar 395"><div class="photo"><img src="assets/cat-395.jpg" alt="Caterpillar 395" loading="lazy"></div><div class="info"><h3>Caterpillar 395</h3><p class="type">Excavator</p><p class="cls">95 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="komatsu pc200 excavator 20 ton" data-slug="komatsu-pc200"><button class="card-open" type="button" data-open="komatsu-pc200" aria-label="View details of Komatsu PC200"><div class="photo"><img src="assets/komatsu-pc200.jpg" alt="Komatsu PC200" loading="lazy"></div><div class="info"><h3>Komatsu PC200</h3><p class="type">Excavator</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="komatsu pc210 excavator 21 ton" data-slug="komatsu-pc210"><button class="card-open" type="button" data-open="komatsu-pc210" aria-label="View details of Komatsu PC210"><div class="photo"><img src="assets/komatsu-pc210.jpg" alt="Komatsu PC210" loading="lazy"></div><div class="info"><h3>Komatsu PC210</h3><p class="type">Excavator</p><p class="cls">21 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="sany sy215c-9 excavator 21.5 ton" data-slug="sany-sy215c-9"><button class="card-open" type="button" data-open="sany-sy215c-9" aria-label="View details of SANY SY215C-9"><div class="photo"><img src="assets/sany-sy215c-9.jpg" alt="SANY SY215C-9" loading="lazy"></div><div class="info"><h3>SANY SY215C-9</h3><p class="type">Excavator</p><p class="cls">21.5 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="sany sy215c excavator 21.5 ton" data-slug="sany-sy215c"><button class="card-open" type="button" data-open="sany-sy215c" aria-label="View details of SANY SY215C"><div class="photo"><img src="assets/sany-sy215c.jpg" alt="SANY SY215C" loading="lazy"></div><div class="info"><h3>SANY SY215C</h3><p class="type">Excavator</p><p class="cls">21.5 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="kobelco sk210lc excavator 21 ton" data-slug="wanwa-20-22t"><button class="card-open" type="button" data-open="wanwa-20-22t" aria-label="View details of Kobelco SK210LC"><div class="photo"><img src="assets/ref-kobelco-sk210lc.jpg" alt="Kobelco SK210LC" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Kobelco SK210LC</h3><p class="type">Excavator</p><p class="cls">21 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xcmg xe335 excavator 33 ton" data-slug="wanwa-30t"><button class="card-open" type="button" data-open="wanwa-30t" aria-label="View details of XCMG XE335"><div class="photo"><img src="assets/ref-xcmg-xe335.jpg" alt="XCMG XE335" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>XCMG XE335</h3><p class="type">Excavator</p><p class="cls">33 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 320d excavator 20 ton" data-slug="wanwa-cat-320d"><button class="card-open" type="button" data-open="wanwa-cat-320d" aria-label="View details of Caterpillar 320D"><div class="photo"><img src="assets/wanwa-cat-320d.jpg" alt="Caterpillar 320D" loading="lazy"></div><div class="info"><h3>Caterpillar 320D</h3><p class="type">Excavator</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 336d excavator 36 ton" data-slug="wanwa-cat-336d"><button class="card-open" type="button" data-open="wanwa-cat-336d" aria-label="View details of Caterpillar 336D"><div class="photo"><img src="assets/wanwa-cat-336d.jpg" alt="Caterpillar 336D" loading="lazy"></div><div class="info"><h3>Caterpillar 336D</h3><p class="type">Excavator</p><p class="cls">36 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 330d excavator 30 ton" data-slug="wanwa-caterpillar-330d"><button class="card-open" type="button" data-open="wanwa-caterpillar-330d" aria-label="View details of Caterpillar 330D"><div class="photo"><img src="assets/ref-cat-330d.jpg" alt="Caterpillar 330D" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Caterpillar 330D</h3><p class="type">Excavator</p><p class="cls">30 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="hitachi zx200 excavator 20 ton" data-slug="wanwa-hitachi-zx200"><button class="card-open" type="button" data-open="wanwa-hitachi-zx200" aria-label="View details of Hitachi ZX200"><div class="photo"><img src="assets/ref-hitachi-zx200.jpg" alt="Hitachi ZX200" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Hitachi ZX200</h3><p class="type">Excavator</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="hitachi zx360 excavator 36 ton" data-slug="wanwa-hitachi-zx360"><button class="card-open" type="button" data-open="wanwa-hitachi-zx360" aria-label="View details of Hitachi ZX360"><div class="photo"><img src="assets/wanwa-hitachi-zx360.jpg" alt="Hitachi ZX360" loading="lazy"></div><div class="info"><h3>Hitachi ZX360</h3><p class="type">Excavator</p><p class="cls">36 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="komatsu pc200-7 excavator 20 ton" data-slug="wanwa-komatsu-pc200-7"><button class="card-open" type="button" data-open="wanwa-komatsu-pc200-7" aria-label="View details of Komatsu PC200-7"><div class="photo"><img src="assets/wanwa-komatsu-pc200-7.jpg" alt="Komatsu PC200-7" loading="lazy"></div><div class="info"><h3>Komatsu PC200-7</h3><p class="type">Excavator</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="komatsu pc200-8 excavator 20 ton" data-slug="wanwa-komatsu-pc200-8"><button class="card-open" type="button" data-open="wanwa-komatsu-pc200-8" aria-label="View details of Komatsu PC200-8"><div class="photo"><img src="assets/wanwa-komatsu-pc200-8.jpg" alt="Komatsu PC200-8" loading="lazy"></div><div class="info"><h3>Komatsu PC200-8</h3><p class="type">Excavator</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="komatsu pc220-7 excavator 22 ton" data-slug="wanwa-komatsu-pc220-7"><button class="card-open" type="button" data-open="wanwa-komatsu-pc220-7" aria-label="View details of Komatsu PC220-7"><div class="photo"><img src="assets/wanwa-komatsu-pc220-7.jpg" alt="Komatsu PC220-7" loading="lazy"></div><div class="info"><h3>Komatsu PC220-7</h3><p class="type">Excavator</p><p class="cls">22 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="komatsu pc300-7 excavator 45 ton" data-slug="wanwa-komatsu-pc300-7"><button class="card-open" type="button" data-open="wanwa-komatsu-pc300-7" aria-label="View details of Komatsu PC300-7"><div class="photo"><img src="assets/wanwa-komatsu-pc300-7.jpg" alt="Komatsu PC300-7" loading="lazy"></div><div class="info"><h3>Komatsu PC300-7</h3><p class="type">Excavator</p><p class="cls">45 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="komatsu pc360 excavator 36 ton" data-slug="wanwa-komatsu-pc360"><button class="card-open" type="button" data-open="wanwa-komatsu-pc360" aria-label="View details of Komatsu PC360"><div class="photo"><img src="assets/wanwa-komatsu-pc360.jpg" alt="Komatsu PC360" loading="lazy"></div><div class="info"><h3>Komatsu PC360</h3><p class="type">Excavator</p><p class="cls">36 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="sany sy215c excavator 21.5 ton" data-slug="wanwa-sany-sy215"><button class="card-open" type="button" data-open="wanwa-sany-sy215" aria-label="View details of SANY SY215C"><div class="photo"><img src="assets/ref-sany-sy215c.jpg" alt="SANY SY215C" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>SANY SY215C</h3><p class="type">Excavator</p><p class="cls">21.5 ton</p><span class="details-link">View details →</span></div></button></article></div></section><section class="cat-section" id="wheel-loaders"><div class="cat-head"><h2 data-i18n="cat_wheel_loaders">Wheel Loaders</h2><span class="count">5 machines</span></div><div class="grid"><article class="card" data-name="caterpillar 966h wheel loader 23 ton" data-slug="cat-966h-xu"><button class="card-open" type="button" data-open="cat-966h-xu" aria-label="View details of Caterpillar 966H"><div class="photo"><img src="assets/cat-966h-xu.jpg" alt="Caterpillar 966H" loading="lazy"></div><div class="info"><h3>Caterpillar 966H</h3><p class="type">Wheel loader</p><p class="cls">23 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 988k wheel loader 50 ton" data-slug="cat-988k-wei"><button class="card-open" type="button" data-open="cat-988k-wei" aria-label="View details of Caterpillar 988K"><div class="photo"><img src="assets/cat-988k-wei.jpg" alt="Caterpillar 988K" loading="lazy"></div><div class="info"><h3>Caterpillar 988K</h3><p class="type">Wheel loader</p><p class="cls">50 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="liugong 856h wheel loader 5 ton" data-slug="wanwa-856h"><button class="card-open" type="button" data-open="wanwa-856h" aria-label="View details of LiuGong 856H"><div class="photo"><img src="assets/ref-liugong-856h.jpg" alt="LiuGong 856H" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>LiuGong 856H</h3><p class="type">Wheel loader</p><p class="cls">5 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="sdlg l956f wheel loader 5 ton" data-slug="wanwa-956l"><button class="card-open" type="button" data-open="wanwa-956l" aria-label="View details of SDLG L956F"><div class="photo"><img src="assets/ref-sdlg-l956f.jpg" alt="SDLG L956F" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>SDLG L956F</h3><p class="type">Wheel loader</p><p class="cls">5 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xcmg zl50gn wheel loader 5 ton" data-slug="wanwa-zl50"><button class="card-open" type="button" data-open="wanwa-zl50" aria-label="View details of XCMG ZL50GN"><div class="photo"><img src="assets/ref-xcmg-zl50gn.jpg" alt="XCMG ZL50GN" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>XCMG ZL50GN</h3><p class="type">Wheel loader</p><p class="cls">5 ton</p><span class="details-link">View details →</span></div></button></article></div></section><section class="cat-section" id="bulldozers"><div class="cat-head"><h2 data-i18n="cat_bulldozers">Bulldozers</h2><span class="count">5 machines</span></div><div class="grid"><article class="card" data-name="caterpillar d10n bulldozer 66 ton" data-slug="cat-d10n-wei"><button class="card-open" type="button" data-open="cat-d10n-wei" aria-label="View details of Caterpillar D10N"><div class="photo"><img src="assets/cat-d10n-wei.jpg" alt="Caterpillar D10N" loading="lazy"></div><div class="info"><h3>Caterpillar D10N</h3><p class="type">Bulldozer</p><p class="cls">66 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar d10r bulldozer 66 ton" data-slug="cat-d10r"><button class="card-open" type="button" data-open="cat-d10r" aria-label="View details of Caterpillar D10R"><div class="photo"><img src="assets/cat-d10r.jpg" alt="Caterpillar D10R" loading="lazy"></div><div class="info"><h3>Caterpillar D10R</h3><p class="type">Bulldozer</p><p class="cls">66 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar d8r bulldozer 38 ton" data-slug="cat-d8r-xu"><button class="card-open" type="button" data-open="cat-d8r-xu" aria-label="View details of Caterpillar D8R"><div class="photo"><img src="assets/cat-d8r-xu.jpg" alt="Caterpillar D8R" loading="lazy"></div><div class="info"><h3>Caterpillar D8R</h3><p class="type">Bulldozer</p><p class="cls">38 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="shantui sd16 bulldozer 160 hp" data-slug="wanwa-sd16"><button class="card-open" type="button" data-open="wanwa-sd16" aria-label="View details of Shantui SD16"><div class="photo"><img src="assets/ref-shantui-sd16.jpg" alt="Shantui SD16" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Shantui SD16</h3><p class="type">Bulldozer</p><p class="cls">160 hp</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="shantui sd22 bulldozer 220 hp" data-slug="wanwa-sd22"><button class="card-open" type="button" data-open="wanwa-sd22" aria-label="View details of Shantui SD22"><div class="photo"><img src="assets/ref-shantui-sd22.jpg" alt="Shantui SD22" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Shantui SD22</h3><p class="type">Bulldozer</p><p class="cls">220 hp</p><span class="details-link">View details →</span></div></button></article></div></section><section class="cat-section" id="motor-graders"><div class="cat-head"><h2 data-i18n="cat_motor_graders">Motor Graders</h2><span class="count">3 machines</span></div><div class="grid"><article class="card" data-name="caterpillar 140k motor grader 20 ton" data-slug="cat-140k-xu"><button class="card-open" type="button" data-open="cat-140k-xu" aria-label="View details of Caterpillar 140K"><div class="photo"><img src="assets/cat-140k-xu.jpg" alt="Caterpillar 140K" loading="lazy"></div><div class="info"><h3>Caterpillar 140K</h3><p class="type">Motor grader</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xcmg gr1803 motor grader" data-slug="wanwa-gr1803"><button class="card-open" type="button" data-open="wanwa-gr1803" aria-label="View details of XCMG GR1803"><div class="photo"><img src="assets/ref-xcmg-gr1803.jpg" alt="XCMG GR1803" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>XCMG GR1803</h3><p class="type">Motor grader</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xcmg gr215 motor grader" data-slug="wanwa-gr2153"><button class="card-open" type="button" data-open="wanwa-gr2153" aria-label="View details of XCMG GR215"><div class="photo"><img src="assets/ref-xcmg-gr215.jpg" alt="XCMG GR215" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>XCMG GR215</h3><p class="type">Motor grader</p><span class="details-link">View details →</span></div></button></article></div></section><section class="cat-section" id="backhoe-loaders"><div class="cat-head"><h2 data-i18n="cat_backhoe_loaders">Backhoe Loaders</h2><span class="count">7 machines</span></div><div class="grid"><article class="card" data-name="wz30-25 backhoe loader 7 ton" data-slug="wanwa-30-25"><button class="card-open" type="button" data-open="wanwa-30-25" aria-label="View details of WZ30-25"><div class="photo"><img src="assets/ref-wz30-25.jpg" alt="WZ30-25" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>WZ30-25</h3><p class="type">Backhoe loader</p><p class="cls">7 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="jcb 3cx backhoe loader 8.3 ton · 83 kw / 112 hp" data-slug="wanwa-3cx"><button class="card-open" type="button" data-open="wanwa-3cx" aria-label="View details of JCB 3CX"><div class="photo"><img src="assets/ref-jcb-3cx.jpg" alt="JCB 3CX" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>JCB 3CX</h3><p class="type">Backhoe loader</p><p class="cls">8.3 ton · 83 kW / 112 hp</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 420f backhoe loader 8.1 ton" data-slug="wanwa-420"><button class="card-open" type="button" data-open="wanwa-420" aria-label="View details of Caterpillar 420F"><div class="photo"><img src="assets/ref-cat-420f.jpg" alt="Caterpillar 420F" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Caterpillar 420F</h3><p class="type">Backhoe loader</p><p class="cls">8.1 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="caterpillar 430f backhoe loader 8.6 ton" data-slug="wanwa-430"><button class="card-open" type="button" data-open="wanwa-430" aria-label="View details of Caterpillar 430F"><div class="photo"><img src="assets/ref-cat-430f.jpg" alt="Caterpillar 430F" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Caterpillar 430F</h3><p class="type">Backhoe loader</p><p class="cls">8.6 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="jcb 4cx backhoe loader 8.5 ton" data-slug="wanwa-4cx"><button class="card-open" type="button" data-open="wanwa-4cx" aria-label="View details of JCB 4CX"><div class="photo"><img src="assets/ref-jcb-4cx.jpg" alt="JCB 4CX" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>JCB 4CX</h3><p class="type">Backhoe loader</p><p class="cls">8.5 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xcmg xc870k backhoe loader" data-slug="wanwa-xc870k"><button class="card-open" type="button" data-open="wanwa-xc870k" aria-label="View details of XCMG XC870K"><div class="photo"><img src="assets/ref-xcmg-xc870k.jpg" alt="XCMG XC870K" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>XCMG XC870K</h3><p class="type">Backhoe loader</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xww388 backhoe loader 8.45 ton · 81 kw · bucket 1.0 m³ · 39 km/h" data-slug="wanwa-xww388"><button class="card-open" type="button" data-open="wanwa-xww388" aria-label="View details of XWW388"><div class="photo"><img src="assets/wanwa-xww388.jpg" alt="XWW388" loading="lazy"></div><div class="info"><h3>XWW388</h3><p class="type">Backhoe loader</p><p class="cls">8.45 ton · 81 kW · bucket 1.0 m³ · 39 km/h</p><span class="details-link">View details →</span></div></button></article></div></section><section class="cat-section" id="dump-trucks"><div class="cat-head"><h2 data-i18n="cat_dump_trucks">Dump Trucks</h2><span class="count">3 machines</span></div><div class="grid"><article class="card" data-name="sinotruk howo 6×4 dump truck 6×4" data-slug="wanwa-howo-6x4"><button class="card-open" type="button" data-open="wanwa-howo-6x4" aria-label="View details of SINOTRUK HOWO 6×4"><div class="photo"><img src="assets/ref-howo-6x4.jpg" alt="SINOTRUK HOWO 6×4" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>SINOTRUK HOWO 6×4</h3><p class="type">Dump truck</p><p class="cls">6×4</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="sinotruk howo 8×4 dump truck 8×4" data-slug="wanwa-howo-8-4"><button class="card-open" type="button" data-open="wanwa-howo-8-4" aria-label="View details of SINOTRUK HOWO 8×4"><div class="photo"><img src="assets/ref-howo-8x4.jpg" alt="SINOTRUK HOWO 8×4" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>SINOTRUK HOWO 8×4</h3><p class="type">Dump truck</p><p class="cls">8×4</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="sinotruk howo tx 6×4 dump truck 371/375 hp u-shaped cargo box" data-slug="howo-tx-6x4-dump"><button class="card-open" type="button" data-open="howo-tx-6x4-dump" aria-label="View details of SINOTRUK HOWO TX 6×4"><div class="photo"><img src="assets/howo-tx-6x4-dump.jpg" alt="SINOTRUK HOWO TX 6×4" loading="lazy"></div><div class="info"><h3>SINOTRUK HOWO TX 6×4</h3><p class="type">Dump truck</p><p class="cls">371/375 HP · U-shaped cargo box</p><span class="details-link">View details →</span></div></button></article></div></section><section class="cat-section" id="howo-trucks"><div class="cat-head"><h2 data-i18n="cat_howo_trucks">HOWO Trucks</h2><span class="count">2 machines</span></div><p class="section-note" data-i18n="howo_p">SINOTRUK HOWO trucks, supplied direct from our source factory in China: the TX 6×4 dump truck with U-shaped cargo box (371/375 HP) for heavy-duty haulage on mines and construction sites, and the heavy-duty 6×4 tractor unit (371/375/380 HP, Euro II/III, left-hand drive) for long-distance haulage with standard semi-trailers. Factory-direct prices with export service to your port — we are looking for distributors for long-term cooperation.</p><div class="grid"><article class="card" data-name="sinotruk howo tx 6×4 dump truck 371/375 hp u-shaped cargo box" data-slug="howo-tx-6x4-dump"><button class="card-open" type="button" data-open="howo-tx-6x4-dump" aria-label="View details of SINOTRUK HOWO TX 6×4"><div class="photo"><img src="assets/howo-tx-6x4-dump.jpg" alt="SINOTRUK HOWO TX 6×4" loading="lazy"></div><div class="info"><h3>SINOTRUK HOWO TX 6×4</h3><p class="type">Dump truck</p><p class="cls">371/375 HP · U-shaped cargo box</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="sinotruk howo 6×4 tractor truck 371/375/380 hp euro ii/iii left-hand drive" data-slug="howo-6x4-tractor"><button class="card-open" type="button" data-open="howo-6x4-tractor" aria-label="View details of SINOTRUK HOWO 6×4 Tractor"><div class="photo"><img src="assets/howo-6x4-tractor.jpg" alt="SINOTRUK HOWO 6×4 Tractor" loading="lazy"></div><div class="info"><h3>SINOTRUK HOWO 6×4 Tractor</h3><p class="type">Tractor truck</p><p class="cls">371/375/380 HP · Euro II/III · Left-hand drive</p><span class="details-link">View details →</span></div></button></article></div></section><section class="cat-section" id="rollers"><div class="cat-head"><h2 data-i18n="cat_rollers">Rollers</h2><span class="count">2 machines</span></div><div class="grid"><article class="card" data-name="xcmg xs123 roller 12 ton" data-slug="wanwa-12t-roller"><button class="card-open" type="button" data-open="wanwa-12t-roller" aria-label="View details of XCMG XS123"><div class="photo"><img src="assets/ref-xcmg-xs123.jpg" alt="XCMG XS123" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>XCMG XS123</h3><p class="type">Roller</p><p class="cls">12 ton</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xcmg xs203 roller 20 ton" data-slug="wanwa-20-ton-roller"><button class="card-open" type="button" data-open="wanwa-20-ton-roller" aria-label="View details of XCMG XS203"><div class="photo"><img src="assets/ref-xcmg-xs203.jpg" alt="XCMG XS203" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>XCMG XS203</h3><p class="type">Roller</p><p class="cls">20 ton</p><span class="details-link">View details →</span></div></button></article></div></section><section class="cat-section" id="skid-steers"><div class="cat-head"><h2 data-i18n="cat_skid_steers">Skid-Steer Loaders</h2><span class="count">9 machines</span></div><div class="grid"><article class="card" data-name="xww h-ts95 skid-steer loader 75 hp · 4200 kg" data-slug="wanwa-h-ts95"><button class="card-open" type="button" data-open="wanwa-h-ts95" aria-label="View details of XWW H-TS95"><div class="photo"><img src="assets/wanwa-h-ts95.jpg" alt="XWW H-TS95" loading="lazy"></div><div class="info"><h3>XWW H-TS95</h3><p class="type">Skid-steer loader</p><p class="cls">75 hp · 4200 kg</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xww s55 skid-steer loader " data-slug="wanwa-s55"><button class="card-open" type="button" data-open="wanwa-s55" aria-label="View details of XWW S55"><div class="photo"><img src="assets/wanwa-s55.jpg" alt="XWW S55" loading="lazy"></div><div class="info"><h3>XWW S55</h3><p class="type">Skid-steer loader</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xww s70 skid-steer loader 750 kg rated load · 0.35–0.5 m³ bucket" data-slug="wanwa-s70"><button class="card-open" type="button" data-open="wanwa-s70" aria-label="View details of XWW S70"><div class="photo"><img src="assets/wanwa-s70.jpg" alt="XWW S70" loading="lazy"></div><div class="info"><h3>XWW S70</h3><p class="type">Skid-steer loader</p><p class="cls">750 kg rated load · 0.35–0.5 m³ bucket</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="swtl4538 skid-steer loader " data-slug="wanwa-swtl4538"><button class="card-open" type="button" data-open="wanwa-swtl4538" aria-label="View details of SWTL4538"><div class="photo"><img src="assets/wanwa-swtl4538.jpg" alt="SWTL4538" loading="lazy"></div><div class="info"><h3>SWTL4538</h3><p class="type">Skid-steer loader</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="swtl5238 skid-steer loader " data-slug="wanwa-swtl5238"><button class="card-open" type="button" data-open="wanwa-swtl5238" aria-label="View details of SWTL5238"><div class="photo"><img src="assets/wanwa-swtl5238.jpg" alt="SWTL5238" loading="lazy"></div><div class="info"><h3>SWTL5238</h3><p class="type">Skid-steer loader</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xww ts125 skid-steer loader 103 kw / 138 hp · 1500 kg rated load" data-slug="wanwa-ts125"><button class="card-open" type="button" data-open="wanwa-ts125" aria-label="View details of XWW TS125"><div class="photo"><img src="assets/wanwa-ts125.jpg" alt="XWW TS125" loading="lazy"></div><div class="info"><h3>XWW TS125</h3><p class="type">Skid-steer loader</p><p class="cls">103 kW / 138 hp · 1500 kg rated load</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="xww ts35 skid-steer loader 18–25 hp · cutting width 1000 mm" data-slug="wanwa-ts35"><button class="card-open" type="button" data-open="wanwa-ts35" aria-label="View details of XWW TS35"><div class="photo"><img src="assets/wanwa-ts35.jpg" alt="XWW TS35" loading="lazy"></div><div class="info"><h3>XWW TS35</h3><p class="type">Skid-steer loader</p><p class="cls">18–25 hp · cutting width 1000 mm</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="bobcat s650 skid-steer loader" data-slug="wanwa-xww-s55-plus"><button class="card-open" type="button" data-open="wanwa-xww-s55-plus" aria-label="View details of Bobcat S650"><div class="photo"><img src="assets/ref-bobcat-s650.jpg" alt="Bobcat S650" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Bobcat S650</h3><p class="type">Skid-steer loader</p><span class="details-link">View details →</span></div></button></article><article class="card" data-name="bobcat s770 skid-steer loader" data-slug="wanwa-xww-s70-plus"><button class="card-open" type="button" data-open="wanwa-xww-s70-plus" aria-label="View details of Bobcat S770"><div class="photo"><img src="assets/ref-bobcat-s770.jpg" alt="Bobcat S770" loading="lazy"><span class="ref-badge" data-ref-badge>Reference photo</span></div><div class="info"><h3>Bobcat S770</h3><p class="type">Skid-steer loader</p><span class="details-link">View details →</span></div></button></article></div></section>
+
+  <section class="cat-section" id="wanwa">
+    <div class="wanwa-band">
+      <h2 id="wanwaH2">Factory Supply <span>Collection</span></h2>
+      <p data-i18n="wanwa_p">A factory supply range sourced through Wanwa Machinery — excavators, backhoe loaders, graders, wheel loaders, bulldozers, dump trucks, rollers and skid-steer loaders. Wanwa is the supplying factory, not a machine brand: every machine is labelled by its real maker and model, and every model is listed in the categories above. Photos marked as reference photos show the model — ask us on WhatsApp for photos of the actual unit and the full factory catalog.</p>
+      <div class="wanwa-stats"><div class="hstat"><b>40</b><span data-i18n="stat_machines">Machines</span></div><div class="hstat"><b>8</b><span data-i18n="stat_categories">Categories</span></div><div class="hstat"><b>2026</b><span data-i18n="wanwa_stat_catalog">Catalog</span></div></div><div class="hero-cta"><a class="btn btn-wa" href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg> <span data-i18n="btn_chat">Chat on WhatsApp</span></a><a class="btn btn-ghost" href="#excavators" data-i18n="wanwa_browse">Browse the categories</a></div>
+    </div>
+  </section>
+
+  <section class="block" id="distributor">
+    <div class="dist-card">
+      <h2 id="dist2H2">Distributors Wanted — <span>Africa · Southeast Asia · Worldwide</span></h2>
+      <p data-i18n="dist2_p">We are a used excavator source factory in China, selling at factory-direct prices. Dealers and partners in Africa, Southeast Asia or any other region are welcome to contact us for long-term cooperation and steady machine supply.</p>
+      <a class="btn btn-wa" href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg> <span data-i18n="chat_wa_prefix">Chat on WhatsApp — </span>+86 139 2340 2911</a>
+      <a class="btn btn-fb" href="https://www.facebook.com/1124287920773369" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4z"/></svg> <span data-i18n="visit_fb">Visit Our Facebook Page</span></a>
+      <a class="btn btn-ghost" href="mailto:quangkhaitq1@gmail.com?subject=Distributor%20cooperation%20enquiry">✉ quangkhaitq1@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <h2>HEYU ZHIXUN INTERNATIONAL TRADING (HAINAN) CO., LTD.</h2>
+        <p data-i18n="foot_desc">Used construction machinery — source factory direct sales from China. Excavators, wheel loaders, bulldozers, motor graders, backhoe loaders, dump trucks, rollers and skid-steer loaders.</p>
+        <p><b data-i18n="foot_dist">We are looking for distributors for long-term cooperation.</b></p>
+      </div>
+      <div>
+        <h3 data-i18n="contact_us">Contact Us</h3>
+        <p>WhatsApp: <a href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener">+86 139 2340 2911</a></p>
+        <p><span data-i18n="email_word">Email</span>: <a href="mailto:quangkhaitq1@gmail.com">quangkhaitq1@gmail.com</a></p>
+        <p>Facebook: <a href="https://www.facebook.com/1124287920773369" target="_blank" rel="noopener" data-i18n="fb_link_text">Used Machinery — Excavator Page</a></p>
+        <div class="foot-btns">
+          <a class="mini-btn mini-wa" href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg> WhatsApp</a>
+          <a class="mini-btn mini-fb" href="https://www.facebook.com/1124287920773369" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4z"/></svg> <span data-i18n="fb_page_btn">Facebook Page</span></a>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="categories_h">Categories</h3>
+        <p><a href="#excavators" data-i18n="cat_excavators">Excavators</a> · <a href="#wheel-loaders" data-i18n="cat_wheel_loaders">Wheel Loaders</a></p>
+        <p><a href="#bulldozers" data-i18n="cat_bulldozers">Bulldozers</a> · <a href="#motor-graders" data-i18n="cat_motor_graders">Motor Graders</a></p>
+        <p><a href="#backhoe-loaders" data-i18n="cat_backhoe_loaders">Backhoe Loaders</a> · <a href="#dump-trucks" data-i18n="cat_dump_trucks">Dump Trucks</a></p>
+        <p><a href="#rollers" data-i18n="cat_rollers">Rollers</a> · <a href="#skid-steers" data-i18n="cat_skid_steers">Skid-Steer Loaders</a></p><p><a href="#howo-trucks" data-i18n="cat_howo_trucks">HOWO Trucks</a></p>
+        <p><a href="#wanwa" data-i18n="wanwa_collection">Factory Supply Collection</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>HEYU ZHIXUN INTERNATIONAL TRADING (HAINAN) CO., LTD.</span>
+      <span class="foot-mark">HYGJ·CN</span>
+      <span>WhatsApp +86 139 2340 2911</span>
+      <span>quangkhaitq1@gmail.com</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20your%20used%20machinery.%20Please%20send%20me%20more%20details." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg><span>WhatsApp</span></a>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close details">✕</button>
+    <div class="modal-photo" id="modalPhoto"></div>
+    <div class="modal-body">
+      <h2 id="modalName"></h2>
+      <p class="type" id="modalType"></p>
+      <p class="ref-note" id="modalRefNote" hidden></p>
+      <table class="spec-table"><tbody id="modalSpecs"></tbody></table>
+      <div class="modal-cta">
+        <a class="btn btn-wa" id="modalWa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C6 18.6 5.5 16.8 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25.5 16 25.5zm6.2-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.8 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg> <span data-i18n="btn_chat">Chat on WhatsApp</span></a>
+        <a class="btn btn-fb" href="https://www.facebook.com/1124287920773369" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4z"/></svg> <span data-i18n="fb_page_btn">Facebook Page</span></a>
+        <a class="btn btn-mail" id="modalMail" href="#" data-i18n="mail_btn">✉ Email Us</a>
+        <p class="wa-number" id="waNumber">WhatsApp: +86 139 2340 2911 · Email: quangkhaitq1@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+var DETAILS = {"cat-140k-xu": {"name": "Caterpillar 140K", "type": "Motor grader", "cls": "20 ton", "img": "assets/cat-140k-xu.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20140K.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20140K", "cat": "Motor Graders"}, "cat-320d": {"name": "Caterpillar 320D", "type": "Excavator", "cls": "20 ton", "img": "assets/cat-320d.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20320D.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20320D", "cat": "Excavators"}, "cat-330d": {"name": "Caterpillar 330D", "type": "Excavator", "cls": "30 ton", "img": "assets/cat-330d.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20330D.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20330D", "cat": "Excavators"}, "cat-336d": {"name": "Caterpillar 336D", "type": "Excavator", "cls": "36 ton", "img": "assets/cat-336d.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20336D.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20336D", "cat": "Excavators"}, "cat-374": {"name": "Caterpillar 374", "type": "Excavator", "cls": "74 ton", "img": "assets/cat-374.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20374.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20374", "cat": "Excavators"}, "cat-375": {"name": "Caterpillar 375", "type": "Excavator", "cls": "75 ton", "img": "assets/cat-375.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20375.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20375", "cat": "Excavators"}, "cat-390d-lme-wei": {"name": "Caterpillar 390D", "type": "Excavator", "cls": "90 ton", "img": "assets/cat-390d-lme-wei.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20390D.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20390D", "cat": "Excavators"}, "cat-390d-xu": {"name": "Caterpillar 390D — Unit 2", "type": "Excavator", "cls": "90 ton", "img": "assets/cat-390d-xu.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20390D%20%E2%80%94%20Unit%202.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20390D%20%E2%80%94%20Unit%202", "cat": "Excavators"}, "cat-390f-l-xu": {"name": "Caterpillar 390F", "type": "Excavator", "cls": "90 ton", "img": "assets/cat-390f-l-xu.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20390F.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20390F", "cat": "Excavators"}, "cat-395": {"name": "Caterpillar 395", "type": "Excavator", "cls": "95 ton", "img": "assets/cat-395.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20395.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20395", "cat": "Excavators"}, "cat-966h-xu": {"name": "Caterpillar 966H", "type": "Wheel loader", "cls": "23 ton", "img": "assets/cat-966h-xu.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20966H.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20966H", "cat": "Wheel Loaders"}, "cat-988k-wei": {"name": "Caterpillar 988K", "type": "Wheel loader", "cls": "50 ton", "img": "assets/cat-988k-wei.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20988K.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20988K", "cat": "Wheel Loaders"}, "cat-d10n-wei": {"name": "Caterpillar D10N", "type": "Bulldozer", "cls": "66 ton", "img": "assets/cat-d10n-wei.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20D10N.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20D10N", "cat": "Bulldozers"}, "cat-d10r": {"name": "Caterpillar D10R", "type": "Bulldozer", "cls": "66 ton", "img": "assets/cat-d10r.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20D10R.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20D10R", "cat": "Bulldozers"}, "cat-d8r-xu": {"name": "Caterpillar D8R", "type": "Bulldozer", "cls": "38 ton", "img": "assets/cat-d8r-xu.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20D8R.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20D8R", "cat": "Bulldozers"}, "komatsu-pc200": {"name": "Komatsu PC200", "type": "Excavator", "cls": "20 ton", "img": "assets/komatsu-pc200.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Komatsu%20PC200.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Komatsu%20PC200", "cat": "Excavators"}, "komatsu-pc210": {"name": "Komatsu PC210", "type": "Excavator", "cls": "21 ton", "img": "assets/komatsu-pc210.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Komatsu%20PC210.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Komatsu%20PC210", "cat": "Excavators"}, "sany-sy215c-9": {"name": "SANY SY215C-9", "type": "Excavator", "cls": "21.5 ton", "img": "assets/sany-sy215c-9.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SANY%20SY215C-9.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SANY%20SY215C-9", "cat": "Excavators"}, "sany-sy215c": {"name": "SANY SY215C", "type": "Excavator", "cls": "21.5 ton", "img": "assets/sany-sy215c.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SANY%20SY215C.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SANY%20SY215C", "cat": "Excavators"}, "wanwa-12t-roller": {"name": "XCMG XS123", "type": "Roller", "cls": "12 ton", "img": "assets/ref-xcmg-xs123.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XCMG%20XS123.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XCMG%20XS123", "cat": "Rollers", "ref": true}, "wanwa-20-22t": {"name": "Kobelco SK210LC", "type": "Excavator", "cls": "21 ton", "img": "assets/ref-kobelco-sk210lc.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Kobelco%20SK210LC.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Kobelco%20SK210LC", "cat": "Excavators", "ref": true}, "wanwa-20-ton-roller": {"name": "XCMG XS203", "type": "Roller", "cls": "20 ton", "img": "assets/ref-xcmg-xs203.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XCMG%20XS203.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XCMG%20XS203", "cat": "Rollers", "ref": true}, "wanwa-30-25": {"name": "WZ30-25", "type": "Backhoe loader", "cls": "7 ton", "img": "assets/ref-wz30-25.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20WZ30-25.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20WZ30-25", "cat": "Backhoe Loaders", "ref": true}, "wanwa-30t": {"name": "XCMG XE335", "type": "Excavator", "cls": "33 ton", "img": "assets/ref-xcmg-xe335.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XCMG%20XE335.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XCMG%20XE335", "cat": "Excavators", "ref": true}, "wanwa-3cx": {"name": "JCB 3CX", "type": "Backhoe loader", "cls": "8.3 ton · 83 kW / 112 hp", "img": "assets/ref-jcb-3cx.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20JCB%203CX.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20JCB%203CX", "cat": "Backhoe Loaders", "ref": true}, "wanwa-420": {"name": "Caterpillar 420F", "type": "Backhoe loader", "cls": "8.1 ton", "img": "assets/ref-cat-420f.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20420F.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20420F", "cat": "Backhoe Loaders", "ref": true}, "wanwa-430": {"name": "Caterpillar 430F", "type": "Backhoe loader", "cls": "8.6 ton", "img": "assets/ref-cat-430f.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20430F.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20430F", "cat": "Backhoe Loaders", "ref": true}, "wanwa-4cx": {"name": "JCB 4CX", "type": "Backhoe loader", "cls": "8.5 ton", "img": "assets/ref-jcb-4cx.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20JCB%204CX.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20JCB%204CX", "cat": "Backhoe Loaders", "ref": true}, "wanwa-856h": {"name": "LiuGong 856H", "type": "Wheel loader", "cls": "5 ton", "img": "assets/ref-liugong-856h.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20LiuGong%20856H.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20LiuGong%20856H", "cat": "Wheel Loaders", "ref": true}, "wanwa-956l": {"name": "SDLG L956F", "type": "Wheel loader", "cls": "5 ton", "img": "assets/ref-sdlg-l956f.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SDLG%20L956F.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SDLG%20L956F", "cat": "Wheel Loaders", "ref": true}, "wanwa-cat-320d": {"name": "Caterpillar 320D", "type": "Excavator", "cls": "20 ton", "img": "assets/wanwa-cat-320d.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20320D.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20320D", "cat": "Excavators"}, "wanwa-cat-336d": {"name": "Caterpillar 336D", "type": "Excavator", "cls": "36 ton", "img": "assets/wanwa-cat-336d.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20336D.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20336D", "cat": "Excavators"}, "wanwa-caterpillar-330d": {"name": "Caterpillar 330D", "type": "Excavator", "cls": "30 ton", "img": "assets/ref-cat-330d.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Caterpillar%20330D.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Caterpillar%20330D", "cat": "Excavators", "ref": true}, "wanwa-gr1803": {"name": "XCMG GR1803", "type": "Motor grader", "cls": "", "img": "assets/ref-xcmg-gr1803.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XCMG%20GR1803.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XCMG%20GR1803", "cat": "Motor Graders", "ref": true}, "wanwa-gr2153": {"name": "XCMG GR215", "type": "Motor grader", "cls": "", "img": "assets/ref-xcmg-gr215.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XCMG%20GR215.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XCMG%20GR215", "cat": "Motor Graders", "ref": true}, "wanwa-h-ts95": {"name": "XWW H-TS95", "type": "Skid-steer loader", "cls": "75 hp · 4200 kg", "img": "assets/wanwa-h-ts95.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XWW%20H-TS95.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XWW%20H-TS95", "cat": "Skid-Steer Loaders"}, "wanwa-hitachi-zx200": {"name": "Hitachi ZX200", "type": "Excavator", "cls": "20 ton", "img": "assets/ref-hitachi-zx200.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Hitachi%20ZX200.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Hitachi%20ZX200", "cat": "Excavators", "ref": true}, "wanwa-hitachi-zx360": {"name": "Hitachi ZX360", "type": "Excavator", "cls": "36 ton", "img": "assets/wanwa-hitachi-zx360.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Hitachi%20ZX360.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Hitachi%20ZX360", "cat": "Excavators"}, "wanwa-howo-6x4": {"name": "SINOTRUK HOWO 6×4", "type": "Dump truck", "cls": "6×4", "img": "assets/ref-howo-6x4.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SINOTRUK%20HOWO%206%C3%974.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SINOTRUK%20HOWO%206%C3%974", "cat": "Dump Trucks", "ref": true}, "wanwa-howo-8-4": {"name": "SINOTRUK HOWO 8×4", "type": "Dump truck", "cls": "8×4", "img": "assets/ref-howo-8x4.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SINOTRUK%20HOWO%208%C3%974.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SINOTRUK%20HOWO%208%C3%974", "cat": "Dump Trucks", "ref": true}, "wanwa-komatsu-pc200-7": {"name": "Komatsu PC200-7", "type": "Excavator", "cls": "20 ton", "img": "assets/wanwa-komatsu-pc200-7.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Komatsu%20PC200-7.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Komatsu%20PC200-7", "cat": "Excavators"}, "wanwa-komatsu-pc200-8": {"name": "Komatsu PC200-8", "type": "Excavator", "cls": "20 ton", "img": "assets/wanwa-komatsu-pc200-8.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Komatsu%20PC200-8.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Komatsu%20PC200-8", "cat": "Excavators"}, "wanwa-komatsu-pc220-7": {"name": "Komatsu PC220-7", "type": "Excavator", "cls": "22 ton", "img": "assets/wanwa-komatsu-pc220-7.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Komatsu%20PC220-7.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Komatsu%20PC220-7", "cat": "Excavators"}, "wanwa-komatsu-pc300-7": {"name": "Komatsu PC300-7", "type": "Excavator", "cls": "45 ton", "img": "assets/wanwa-komatsu-pc300-7.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Komatsu%20PC300-7.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Komatsu%20PC300-7", "cat": "Excavators"}, "wanwa-komatsu-pc360": {"name": "Komatsu PC360", "type": "Excavator", "cls": "36 ton", "img": "assets/wanwa-komatsu-pc360.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Komatsu%20PC360.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Komatsu%20PC360", "cat": "Excavators"}, "wanwa-s55": {"name": "XWW S55", "type": "Skid-steer loader", "cls": "", "img": "assets/wanwa-s55.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XWW%20S55.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XWW%20S55", "cat": "Skid-Steer Loaders"}, "wanwa-s70": {"name": "XWW S70", "type": "Skid-steer loader", "cls": "750 kg rated load · 0.35–0.5 m³ bucket", "img": "assets/wanwa-s70.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XWW%20S70.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XWW%20S70", "cat": "Skid-Steer Loaders"}, "wanwa-sany-sy215": {"name": "SANY SY215C", "type": "Excavator", "cls": "21.5 ton", "img": "assets/ref-sany-sy215c.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SANY%20SY215C.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SANY%20SY215C", "cat": "Excavators", "ref": true}, "wanwa-sd16": {"name": "Shantui SD16", "type": "Bulldozer", "cls": "160 hp", "img": "assets/ref-shantui-sd16.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Shantui%20SD16.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Shantui%20SD16", "cat": "Bulldozers", "ref": true}, "wanwa-sd22": {"name": "Shantui SD22", "type": "Bulldozer", "cls": "220 hp", "img": "assets/ref-shantui-sd22.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Shantui%20SD22.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Shantui%20SD22", "cat": "Bulldozers", "ref": true}, "wanwa-swtl4538": {"name": "SWTL4538", "type": "Skid-steer loader", "cls": "", "img": "assets/wanwa-swtl4538.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SWTL4538.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SWTL4538", "cat": "Skid-Steer Loaders"}, "wanwa-swtl5238": {"name": "SWTL5238", "type": "Skid-steer loader", "cls": "", "img": "assets/wanwa-swtl5238.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SWTL5238.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SWTL5238", "cat": "Skid-Steer Loaders"}, "wanwa-ts125": {"name": "XWW TS125", "type": "Skid-steer loader", "cls": "103 kW / 138 hp · 1500 kg rated load", "img": "assets/wanwa-ts125.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XWW%20TS125.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XWW%20TS125", "cat": "Skid-Steer Loaders"}, "wanwa-ts35": {"name": "XWW TS35", "type": "Skid-steer loader", "cls": "18–25 hp · cutting width 1000 mm", "img": "assets/wanwa-ts35.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XWW%20TS35.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XWW%20TS35", "cat": "Skid-Steer Loaders"}, "wanwa-xc870k": {"name": "XCMG XC870K", "type": "Backhoe loader", "cls": "", "img": "assets/ref-xcmg-xc870k.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XCMG%20XC870K.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XCMG%20XC870K", "cat": "Backhoe Loaders", "ref": true}, "wanwa-xww-s55-plus": {"name": "Bobcat S650", "type": "Skid-steer loader", "cls": "", "img": "assets/ref-bobcat-s650.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Bobcat%20S650.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Bobcat%20S650", "cat": "Skid-Steer Loaders", "ref": true}, "wanwa-xww-s70-plus": {"name": "Bobcat S770", "type": "Skid-steer loader", "cls": "", "img": "assets/ref-bobcat-s770.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20Bobcat%20S770.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20Bobcat%20S770", "cat": "Skid-Steer Loaders", "ref": true}, "wanwa-xww388": {"name": "XWW388", "type": "Backhoe loader", "cls": "8.45 ton · 81 kW · bucket 1.0 m³ · 39 km/h", "img": "assets/wanwa-xww388.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XWW388.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XWW388", "cat": "Backhoe Loaders"}, "wanwa-zl50": {"name": "XCMG ZL50GN", "type": "Wheel loader", "cls": "5 ton", "img": "assets/ref-xcmg-zl50gn.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20XCMG%20ZL50GN.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20XCMG%20ZL50GN", "cat": "Wheel Loaders", "ref": true}, "howo-tx-6x4-dump": {"name": "SINOTRUK HOWO TX 6×4", "type": "Dump truck", "cls": "371/375 HP · U-shaped cargo box", "img": "assets/howo-tx-6x4-dump.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SINOTRUK%20HOWO%20TX%206%C3%974.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SINOTRUK%20HOWO%20TX%206%C3%974", "cat": "HOWO Trucks"}, "howo-6x4-tractor": {"name": "SINOTRUK HOWO 6×4 Tractor", "type": "Tractor truck", "cls": "371/375/380 HP · Euro II/III · Left-hand drive", "img": "assets/howo-6x4-tractor.jpg", "wa": "https://wa.me/8613923402911?text=Hello%2C%20I%20am%20interested%20in%20the%20SINOTRUK%20HOWO%206%C3%974%20Tractor.%20Please%20send%20me%20more%20details.", "mail": "mailto:quangkhaitq1@gmail.com?subject=Enquiry%3A%20SINOTRUK%20HOWO%206%C3%974%20Tractor", "cat": "HOWO Trucks"}};
+var back = document.getElementById('modalBack');
+function openDetail(slug){
+  var d = DETAILS[slug]; if(!d) return;
+  var photo = document.getElementById('modalPhoto');
+  if(d.img){ photo.innerHTML = '<img src="' + d.img + '" alt="' + d.name + '">' + (d.ref ? '<span class="ref-badge" data-ref-badge>' + I18N[curLang].ref_badge + '</span>' : ''); }
+  else { photo.innerHTML = '<div class="nophoto"><div class="nophoto-inner"><span class="nophoto-title">' + I18N[curLang].photo_req + '</span><span class="nophoto-sub">' + I18N[curLang].modal_photo_sub + '</span></div></div>'; }
+  document.getElementById('modalName').textContent = d.name;
+  document.getElementById('modalType').textContent = trType(d.type);
+  var L = I18N[curLang];
+  var rows = '<tr><td>' + L.spec_model + '</td><td>' + d.name + '</td></tr><tr><td>' + L.spec_type + '</td><td>' + trType(d.type) + '</td></tr>';
+  if(d.cls) rows += '<tr><td>' + L.spec_class + '</td><td>' + trCls(d.cls) + '</td></tr>';
+  rows += '<tr><td>' + L.spec_category + '</td><td>' + trCat(d.cat) + '</td></tr>';
+  document.getElementById('modalSpecs').innerHTML = rows;
+  var rn = document.getElementById('modalRefNote');
+  if(d.ref){ rn.textContent = L.ref_note; rn.hidden = false; } else { rn.hidden = true; }
+  document.getElementById('modalWa').href = 'https://wa.me/8613923402911?text=' + encodeURIComponent(L.wa_msg_machine.replace('{name}', d.name));
+  document.getElementById('modalMail').href = 'mailto:quangkhaitq1@gmail.com?subject=' + encodeURIComponent(L.mail_enquiry + ': ' + d.name);
+  back.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeDetail(){ back.classList.remove('open'); document.body.style.overflow = ''; }
+document.addEventListener('click', function(e){
+  var t = e.target.closest('[data-open]');
+  if(t){ openDetail(t.getAttribute('data-open')); }
+});
+document.getElementById('modalClose').addEventListener('click', closeDetail);
+back.addEventListener('click', function(e){ if(e.target === back) closeDetail(); });
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeDetail(); });
+
+/* category chips: scroll to section */
+document.getElementById('chips').addEventListener('click', function(e){
+  var chip = e.target.closest('.chip'); if(!chip) return;
+  document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('is-active'); });
+  chip.classList.add('is-active');
+  var target = chip.getAttribute('data-target');
+  var el = target === 'top' ? document.getElementById('catalog') : document.getElementById(target);
+  if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+});
+
+/* search filter */
+var searchInput = document.getElementById('search');
+searchInput.addEventListener('input', function(){
+  var q = searchInput.value.trim().toLowerCase();
+  var anyVisible = false;
+  document.querySelectorAll('.cat-section').forEach(function(sec){
+    if(!sec.querySelectorAll('.card').length){ sec.style.display = ''; return; }
+    var secVisible = false;
+    sec.querySelectorAll('.card').forEach(function(card){
+      var typeEl = card.querySelector('.type');
+      var hit = !q || card.getAttribute('data-name').indexOf(q) !== -1 || (typeEl && typeEl.textContent.toLowerCase().indexOf(q) !== -1);
+      card.style.display = hit ? '' : 'none';
+      if(hit) secVisible = true;
+    });
+    sec.style.display = secVisible ? '' : 'none';
+    if(secVisible) anyVisible = true;
+  });
+  document.getElementById('noResults').style.display = anyVisible ? 'none' : 'block';
+});
+</script>
+<script>
+/* ===== 7-language switcher: en (default), fr, es, pt, ar (RTL), id, zh ===== */
+var I18N = {
+en: {language:"Language", doc_title:"Used Machinery — Source Factory Direct Sales",
+hero_kicker:"Source Factory · China", hero_h1a:"Used Construction Machinery, ", hero_h1b:"Factory-Direct",
+hero_p:"Quality-checked used excavators, loaders, dozers and more — supplied straight from our factory yard in China to ports worldwide.",
+hero_browse:"Browse {n} Machines", btn_chat:"Chat on WhatsApp", btn_fb_ours:"Our Facebook Page",
+wa_us:"WhatsApp Us", follow_fb:"Follow on Facebook", email_label:"✉ Email:", email_word:"Email",
+about_h2:"About Our Factory",
+about_p1:"We are a <b>source factory in China for used construction machinery</b> — excavators first, plus wheel loaders, bulldozers, motor graders, backhoe loaders, dump trucks, rollers and skid-steer loaders. Every machine is selected and checked at our own yard before it is offered for export.",
+about_p2:"Buying from the source means <b>factory-direct prices</b> with no middlemen, and brand quality you can rely on: Caterpillar, SANY, Komatsu and XCMG. Tell us the model and quantity you need — custom quantities can be arranged — and we will prepare the machine, photos and export documents for your port.",
+point1:"Source factory — no middlemen, factory-direct prices",
+point2:"Full machine checks and real yard photos before shipment",
+point3:"Export packing and shipping arranged to your port",
+point4:"Fast reply on WhatsApp — send us any model you are looking for",
+dist_h2a:"Become a ", dist_h2b:"Distributor",
+dist_p:"We are looking for distributors in <b>Africa, Southeast Asia and other regions</b> for long-term cooperation. If you sell or rent construction machinery in your market, talk to us about steady supply at factory prices.",
+fb_page_btn:"Facebook Page", email_us_btn:"Email Us",
+featured_h2:"Featured Machines", featured_note:"Our most requested models — tap any machine for full details and a direct chat with us.",
+browse_h2:"Browse by Category", browse_note:"{total} machines in {cats} categories. Pick a category to jump straight to it.",
+machines_available:"{n} machines available", machines_count:"{n} machines",
+chip_all:"All Machines", chip_dist:"Distributors",
+search_ph:"Search a model — e.g. 336D, SY215C, PC200…",
+noresults_1:"No machines match your search. Try another model, or ", noresults_link:"ask us on WhatsApp", noresults_2:" — we may have it in the yard.",
+view_details:"View details →", view_details_of:"View details of",
+photo_req:"Photo on request", ask_wa:"Ask us on WhatsApp", modal_photo_sub:"Ask us on WhatsApp and we will send real yard photos",
+wanwa_b:"Collection", wanwa_collection:"Factory Supply Collection", wanwa_stat_catalog:"Catalog", wanwa_browse:"Browse the categories",
+wanwa_p:"A factory supply range sourced through Wanwa Machinery — excavators, backhoe loaders, graders, wheel loaders, bulldozers, dump trucks, rollers and skid-steer loaders. Wanwa is the supplying factory, not a machine brand: every machine is labelled by its real maker and model, and every model is listed in the categories above. Photos marked as reference photos show the model — ask us on WhatsApp for photos of the actual unit and the full factory catalog.", wanwa_a:"Factory Supply ", nav_factory:"Factory Supply", ref_badge:"Reference photo", ref_note:"Reference photo of this model — message us on WhatsApp for photos and videos of the actual unit.",
+dist2_h2a:"Distributors Wanted — ", dist2_h2b:"Africa · Southeast Asia · Worldwide",
+dist2_p:"We are a used excavator source factory in China, selling at factory-direct prices. Dealers and partners in Africa, Southeast Asia or any other region are welcome to contact us for long-term cooperation and steady machine supply.",
+chat_wa_prefix:"Chat on WhatsApp — ", visit_fb:"Visit Our Facebook Page",
+foot_desc:"Used construction machinery — source factory direct sales from China. Excavators, wheel loaders, bulldozers, motor graders, backhoe loaders, dump trucks, rollers and skid-steer loaders.",
+foot_dist:"We are looking for distributors for long-term cooperation.",
+contact_us:"Contact Us", categories_h:"Categories", fb_link_text:"Used Machinery — Excavator Page",
+spec_model:"Model", spec_type:"Type", spec_class:"Class", spec_category:"Category",
+close_details:"Close details", mail_btn:"✉ Email Us",
+contact_line:"WhatsApp: {n} · Email: {e}",
+wa_msg_generic:"Hello, I am interested in your used machinery. Please send me more details.",
+wa_msg_machine:"Hello, I am interested in the {name}. Please send me more details.",
+mail_enquiry:"Enquiry", mail_dist_subject:"Distributor cooperation enquiry",
+cat_excavators:"Excavators", cat_wheel_loaders:"Wheel Loaders", cat_bulldozers:"Bulldozers", cat_motor_graders:"Motor Graders",
+cat_backhoe_loaders:"Backhoe Loaders", cat_dump_trucks:"Dump Trucks", cat_rollers:"Rollers", cat_skid_steers:"Skid-Steer Loaders", cat_howo_trucks:"HOWO Trucks", howo_p:"SINOTRUK HOWO trucks, supplied direct from our source factory in China: the TX 6×4 dump truck with U-shaped cargo box (371/375 HP) for heavy-duty haulage on mines and construction sites, and the heavy-duty 6×4 tractor unit (371/375/380 HP, Euro II/III, left-hand drive) for long-distance haulage with standard semi-trailers. Factory-direct prices with export service to your port — we are looking for distributors for long-term cooperation.",
+nav_loaders:"Loaders", nav_graders:"Graders", nav_backhoes:"Backhoes", nav_skid:"Skid-Steers",
+stat_machines:"Machines", stat_categories:"Categories", stat_brands:"Brands", stat_languages:"Languages"},
+
+fr: {language:"Langue", doc_title:"Machines d'occasion — Vente directe d'usine",
+hero_kicker:"Usine source · Chine", hero_h1a:"Machines de construction d'occasion, ", hero_h1b:"direct usine",
+hero_p:"Des pelles, chargeuses, bulldozers et plus encore, contrôlés avec soin — expédiés directement de notre parc en Chine vers les ports du monde entier.",
+hero_browse:"Voir les {n} machines", btn_chat:"Discuter sur WhatsApp", btn_fb_ours:"Notre page Facebook",
+wa_us:"Nous écrire sur WhatsApp", follow_fb:"Suivez-nous sur Facebook", email_label:"✉ E-mail :", email_word:"E-mail",
+about_h2:"Notre usine",
+about_p1:"Nous sommes une <b>usine source en Chine pour les machines de construction d'occasion</b> — d'abord les pelles, plus les chargeuses sur pneus, bulldozers, niveleuses, tractopelles, camions-bennes, rouleaux compacteurs et chargeuses compactes. Chaque machine est sélectionnée et contrôlée dans notre propre parc avant d'être proposée à l'exportation.",
+about_p2:"Acheter à la source, c'est bénéficier de <b>prix directs d'usine</b> sans intermédiaires, et d'une qualité de marque fiable : Caterpillar, SANY, Komatsu et XCMG. Indiquez-nous le modèle et la quantité souhaités — les quantités sur mesure sont possibles — et nous préparerons la machine, les photos et les documents d'exportation pour votre port.",
+point1:"Usine source — aucun intermédiaire, prix directs d'usine",
+point2:"Contrôle complet des machines et photos réelles du parc avant expédition",
+point3:"Emballage export et expédition organisés jusqu'à votre port",
+point4:"Réponse rapide sur WhatsApp — envoyez-nous le modèle que vous cherchez",
+dist_h2a:"Devenez ", dist_h2b:"distributeur",
+dist_p:"Nous recherchons des distributeurs en <b>Afrique, en Asie du Sud-Est et dans d'autres régions</b> pour une coopération à long terme. Si vous vendez ou louez des machines de construction sur votre marché, parlons d'un approvisionnement régulier aux prix d'usine.",
+fb_page_btn:"Page Facebook", email_us_btn:"Écrivez-nous",
+featured_h2:"Machines en vedette", featured_note:"Nos modèles les plus demandés — touchez une machine pour voir tous les détails et discuter directement avec nous.",
+browse_h2:"Parcourir par catégorie", browse_note:"{total} machines en {cats} catégories. Choisissez une catégorie pour y accéder directement.",
+machines_available:"{n} machines disponibles", machines_count:"{n} machines",
+chip_all:"Toutes les machines", chip_dist:"Distributeurs",
+search_ph:"Rechercher un modèle — ex. 336D, SY215C, PC200…",
+noresults_1:"Aucune machine ne correspond à votre recherche. Essayez un autre modèle, ou ", noresults_link:"demandez-nous sur WhatsApp", noresults_2:" — nous l'avons peut-être dans notre parc.",
+view_details:"Voir les détails →", view_details_of:"Voir les détails de",
+photo_req:"Photo sur demande", ask_wa:"Demandez-nous sur WhatsApp", modal_photo_sub:"Demandez-nous sur WhatsApp et nous vous enverrons de vraies photos du parc",
+wanwa_b:"Collection", wanwa_collection:"Collection Usine", wanwa_stat_catalog:"Catalogue", wanwa_browse:"Parcourir les catégories",
+wanwa_p:"Une gamme fournie par l'usine Wanwa Machinery — pelles, tractopelles, niveleuses, chargeuses sur pneus, bulldozers, camions-bennes, rouleaux compacteurs et chargeuses compactes. Wanwa est l'usine fournisseur, et non une marque de machines : chaque machine est désignée par son fabricant et son modèle réels, et chaque modèle figure dans les catégories ci-dessus. Les photos marquées comme photos de référence montrent le modèle — demandez-nous sur WhatsApp les photos de la machine réelle et le catalogue complet de l'usine.", wanwa_a:"Approvisionnement usine ", nav_factory:"Usine", ref_badge:"Photo de référence", ref_note:"Photo de référence de ce modèle — écrivez-nous sur WhatsApp pour recevoir les photos et vidéos de la machine réelle.",
+dist2_h2a:"Distributeurs recherchés — ", dist2_h2b:"Afrique · Asie du Sud-Est · Monde entier",
+dist2_p:"Nous sommes une usine source de pelles d'occasion en Chine, avec des prix directs d'usine. Les concessionnaires et partenaires d'Afrique, d'Asie du Sud-Est ou de toute autre région sont invités à nous contacter pour une coopération à long terme et un approvisionnement régulier en machines.",
+chat_wa_prefix:"Discuter sur WhatsApp — ", visit_fb:"Visitez notre page Facebook",
+foot_desc:"Machines de construction d'occasion — vente directe d'usine depuis la Chine. Pelles, chargeuses sur pneus, bulldozers, niveleuses, tractopelles, camions-bennes, rouleaux compacteurs et chargeuses compactes.",
+foot_dist:"Nous recherchons des distributeurs pour une coopération à long terme.",
+contact_us:"Contactez-nous", categories_h:"Catégories", fb_link_text:"Used Machinery — page Excavator",
+spec_model:"Modèle", spec_type:"Type", spec_class:"Classe", spec_category:"Catégorie",
+close_details:"Fermer les détails", mail_btn:"✉ Écrivez-nous",
+contact_line:"WhatsApp : {n} · E-mail : {e}",
+wa_msg_generic:"Bonjour, je suis intéressé par vos machines d'occasion. Veuillez m'envoyer plus de détails.",
+wa_msg_machine:"Bonjour, je suis intéressé par le modèle {name}. Veuillez m'envoyer plus de détails.",
+mail_enquiry:"Demande", mail_dist_subject:"Demande de coopération distributeur",
+cat_excavators:"Excavatrices", cat_wheel_loaders:"Chargeuses sur pneus", cat_bulldozers:"Bulldozers", cat_motor_graders:"Niveleuses",
+cat_backhoe_loaders:"Tractopelles", cat_dump_trucks:"Camions-bennes", cat_rollers:"Rouleaux compacteurs", cat_skid_steers:"Chargeuses compactes", cat_howo_trucks:"Camions HOWO", howo_p:"Camions SINOTRUK HOWO, fournis directement par notre usine source en Chine : le camion-benne TX 6×4 à benne en U (371/375 ch) pour le transport lourd dans les mines et sur les chantiers, et le tracteur routier lourd 6×4 (371/375/380 ch, Euro II/III, conduite à gauche) pour le transport longue distance avec semi-remorques standard. Prix directs d’usine et service d’exportation jusqu’à votre port — nous recherchons des distributeurs pour une coopération à long terme.",
+nav_loaders:"Chargeuses", nav_graders:"Niveleuses", nav_backhoes:"Tractopelles", nav_skid:"Chargeuses compactes",
+stat_machines:"Machines", stat_categories:"Catégories", stat_brands:"Marques", stat_languages:"Langues"},
+
+es: {language:"Idioma", doc_title:"Maquinaria usada — Venta directa de fábrica",
+hero_kicker:"Fábrica de origen · China", hero_h1a:"Maquinaria de construcción usada, ", hero_h1b:"directa de fábrica",
+hero_p:"Excavadoras, cargadoras, bulldozers y más, con calidad revisada — suministrados directamente desde nuestro patio en China a puertos de todo el mundo.",
+hero_browse:"Ver las {n} máquinas", btn_chat:"Chatear por WhatsApp", btn_fb_ours:"Nuestra página de Facebook",
+wa_us:"Escríbenos por WhatsApp", follow_fb:"Síguenos en Facebook", email_label:"✉ Correo:", email_word:"Correo",
+about_h2:"Sobre nuestra fábrica",
+about_p1:"Somos una <b>fábrica de origen en China de maquinaria de construcción usada</b>: primero excavadoras, además de cargadoras de ruedas, bulldozers, motoniveladoras, retroexcavadoras, camiones volquete, rodillos y minicargadoras. Cada máquina se selecciona y se revisa en nuestro propio patio antes de ofrecerla para exportación.",
+about_p2:"Comprar en el origen significa <b>precios directos de fábrica</b> sin intermediarios y una calidad de marca en la que puede confiar: Caterpillar, SANY, Komatsu y XCMG. Díganos el modelo y la cantidad que necesita — se pueden organizar cantidades a medida — y prepararemos la máquina, las fotos y los documentos de exportación para su puerto.",
+point1:"Fábrica de origen: sin intermediarios, precios directos de fábrica",
+point2:"Revisión completa de la máquina y fotos reales del patio antes del envío",
+point3:"Embalaje de exportación y envío organizados hasta su puerto",
+point4:"Respuesta rápida por WhatsApp: envíenos cualquier modelo que esté buscando",
+dist_h2a:"Conviértase en ", dist_h2b:"distribuidor",
+dist_p:"Buscamos distribuidores en <b>África, el Sudeste Asiático y otras regiones</b> para una cooperación a largo plazo. Si vende o alquila maquinaria de construcción en su mercado, hablemos de un suministro constante a precios de fábrica.",
+fb_page_btn:"Página de Facebook", email_us_btn:"Escríbenos",
+featured_h2:"Máquinas destacadas", featured_note:"Nuestros modelos más solicitados: toque cualquier máquina para ver todos los detalles y chatear directamente con nosotros.",
+browse_h2:"Explorar por categoría", browse_note:"{total} máquinas en {cats} categorías. Elija una categoría para ir directamente a ella.",
+machines_available:"{n} máquinas disponibles", machines_count:"{n} máquinas",
+chip_all:"Todas las máquinas", chip_dist:"Distribuidores",
+search_ph:"Busque un modelo: p. ej., 336D, SY215C, PC200…",
+noresults_1:"Ninguna máquina coincide con su búsqueda. Pruebe con otro modelo o ", noresults_link:"pregúntenos por WhatsApp", noresults_2:": puede que la tengamos en el patio.",
+view_details:"Ver detalles →", view_details_of:"Ver detalles de",
+photo_req:"Foto a petición", ask_wa:"Pregúntenos por WhatsApp", modal_photo_sub:"Pregúntenos por WhatsApp y le enviaremos fotos reales del patio",
+wanwa_b:"Colección", wanwa_collection:"Colección de fábrica", wanwa_stat_catalog:"Catálogo", wanwa_browse:"Ver las categorías",
+wanwa_p:"Una gama de suministro de fábrica a través de Wanwa Machinery: excavadoras, retroexcavadoras, motoniveladoras, cargadoras de ruedas, bulldozers, camiones volquete, rodillos y minicargadoras. Wanwa es la fábrica suministradora, no una marca de máquinas: cada máquina se identifica por su fabricante y modelo reales, y cada modelo aparece en las categorías de arriba. Las fotos marcadas como fotos de referencia muestran el modelo: pida por WhatsApp las fotos de la unidad real y el catálogo completo de la fábrica.", wanwa_a:"Suministro de fábrica ", nav_factory:"De fábrica", ref_badge:"Foto de referencia", ref_note:"Foto de referencia de este modelo: escríbanos por WhatsApp para recibir fotos y videos de la unidad real.",
+dist2_h2a:"Se buscan distribuidores — ", dist2_h2b:"África · Sudeste Asiático · Todo el mundo",
+dist2_p:"Somos una fábrica de origen de excavadoras usadas en China, con precios directos de fábrica. Los distribuidores y socios de África, el Sudeste Asiático o cualquier otra región pueden contactarnos para una cooperación a largo plazo y un suministro constante de máquinas.",
+chat_wa_prefix:"Chatear por WhatsApp — ", visit_fb:"Visite nuestra página de Facebook",
+foot_desc:"Maquinaria de construcción usada: venta directa de fábrica desde China. Excavadoras, cargadoras de ruedas, bulldozers, motoniveladoras, retroexcavadoras, camiones volquete, rodillos y minicargadoras.",
+foot_dist:"Buscamos distribuidores para una cooperación a largo plazo.",
+contact_us:"Contáctenos", categories_h:"Categorías", fb_link_text:"Used Machinery — Página de excavadoras",
+spec_model:"Modelo", spec_type:"Tipo", spec_class:"Clase", spec_category:"Categoría",
+close_details:"Cerrar detalles", mail_btn:"✉ Escríbenos",
+contact_line:"WhatsApp: {n} · Correo: {e}",
+wa_msg_generic:"Hola, me interesa su maquinaria usada. Por favor, envíeme más detalles.",
+wa_msg_machine:"Hola, me interesa el modelo {name}. Por favor, envíeme más detalles.",
+mail_enquiry:"Consulta", mail_dist_subject:"Consulta de cooperación como distribuidor",
+cat_excavators:"Excavadoras", cat_wheel_loaders:"Cargadoras de ruedas", cat_bulldozers:"Bulldozers", cat_motor_graders:"Motoniveladoras",
+cat_backhoe_loaders:"Retroexcavadoras", cat_dump_trucks:"Camiones volquete", cat_rollers:"Rodillos", cat_skid_steers:"Minicargadoras", cat_howo_trucks:"Camiones HOWO", howo_p:"Camiones SINOTRUK HOWO, suministrados directamente desde nuestra fábrica de origen en China: el camión volquete TX 6×4 con caja en U (371/375 HP) para transporte pesado en minas y obras, y la cabeza tractora pesada 6×4 (371/375/380 HP, Euro II/III, volante a la izquierda) para transporte de larga distancia con semirremolques estándar. Precios directos de fábrica con servicio de exportación hasta su puerto: buscamos distribuidores para una cooperación a largo plazo.",
+nav_loaders:"Cargadoras", nav_graders:"Niveladoras", nav_backhoes:"Retroexcavadoras", nav_skid:"Minicargadoras",
+stat_machines:"Máquinas", stat_categories:"Categorías", stat_brands:"Marcas", stat_languages:"Idiomas"},
+
+pt: {language:"Idioma", doc_title:"Máquinas usadas — Venda direta da fábrica",
+hero_kicker:"Fábrica de origem · China", hero_h1a:"Máquinas de construção usadas, ", hero_h1b:"direto da fábrica",
+hero_p:"Escavadeiras, carregadeiras, tratores e muito mais, com qualidade verificada — fornecidos diretamente do nosso pátio na China para portos em todo o mundo.",
+hero_browse:"Ver as {n} máquinas", btn_chat:"Conversar no WhatsApp", btn_fb_ours:"Nossa página no Facebook",
+wa_us:"Fale conosco no WhatsApp", follow_fb:"Siga-nos no Facebook", email_label:"✉ E-mail:", email_word:"E-mail",
+about_h2:"Sobre nossa fábrica",
+about_p1:"Somos uma <b>fábrica de origem na China de máquinas de construção usadas</b> — escavadeiras em primeiro lugar, além de carregadeiras de rodas, tratores de esteira, motoniveladoras, retroescavadeiras, caminhões basculantes, rolos compactadores e minicarregadeiras. Cada máquina é selecionada e verificada em nosso próprio pátio antes de ser oferecida para exportação.",
+about_p2:"Comprar da fonte significa <b>preços diretos de fábrica</b>, sem intermediários, e qualidade de marcas confiáveis: Caterpillar, SANY, Komatsu e XCMG. Diga-nos o modelo e a quantidade de que você precisa — quantidades sob medida podem ser organizadas — e prepararemos a máquina, as fotos e os documentos de exportação para o seu porto.",
+point1:"Fábrica de origem — sem intermediários, preços diretos de fábrica",
+point2:"Verificação completa da máquina e fotos reais do pátio antes do embarque",
+point3:"Embalagem de exportação e embarque organizados até o seu porto",
+point4:"Resposta rápida no WhatsApp — envie-nos qualquer modelo que você procura",
+dist_h2a:"Seja um ", dist_h2b:"distribuidor",
+dist_p:"Procuramos distribuidores na <b>África, no Sudeste Asiático e em outras regiões</b> para cooperação de longo prazo. Se você vende ou aluga máquinas de construção no seu mercado, fale conosco sobre fornecimento constante a preços de fábrica.",
+fb_page_btn:"Página no Facebook", email_us_btn:"Envie um e-mail",
+featured_h2:"Máquinas em destaque", featured_note:"Nossos modelos mais procurados — toque em qualquer máquina para ver todos os detalhes e conversar diretamente conosco.",
+browse_h2:"Navegar por categoria", browse_note:"{total} máquinas em {cats} categorias. Escolha uma categoria para ir direto a ela.",
+machines_available:"{n} máquinas disponíveis", machines_count:"{n} máquinas",
+chip_all:"Todas as máquinas", chip_dist:"Distribuidores",
+search_ph:"Pesquise um modelo — ex.: 336D, SY215C, PC200…",
+noresults_1:"Nenhuma máquina corresponde à sua pesquisa. Tente outro modelo ou ", noresults_link:"pergunte-nos no WhatsApp", noresults_2:" — talvez tenhamos no pátio.",
+view_details:"Ver detalhes →", view_details_of:"Ver detalhes de",
+photo_req:"Foto sob consulta", ask_wa:"Pergunte-nos no WhatsApp", modal_photo_sub:"Pergunte-nos no WhatsApp e enviaremos fotos reais do pátio",
+wanwa_b:"Coleção", wanwa_collection:"Coleção da fábrica", wanwa_stat_catalog:"Catálogo", wanwa_browse:"Ver as categorias",
+wanwa_p:"Uma linha de fornecimento de fábrica através da Wanwa Machinery — escavadeiras, retroescavadeiras, motoniveladoras, carregadeiras de rodas, tratores de esteira, caminhões basculantes, rolos compactadores e minicarregadeiras. A Wanwa é a fábrica fornecedora, não uma marca de máquinas: cada máquina é identificada pelo fabricante e modelo reais, e cada modelo está listado nas categorias acima. As fotos marcadas como fotos de referência mostram o modelo — peça pelo WhatsApp as fotos da unidade real e o catálogo completo da fábrica.", wanwa_a:"Fornecimento de fábrica ", nav_factory:"Da fábrica", ref_badge:"Foto de referência", ref_note:"Foto de referência deste modelo — fale conosco no WhatsApp para receber fotos e vídeos da unidade real.",
+dist2_h2a:"Procuramos distribuidores — ", dist2_h2b:"África · Sudeste Asiático · Mundo todo",
+dist2_p:"Somos uma fábrica de origem de escavadeiras usadas na China, com preços diretos de fábrica. Revendedores e parceiros da África, do Sudeste Asiático ou de qualquer outra região são bem-vindos para cooperação de longo prazo e fornecimento constante de máquinas.",
+chat_wa_prefix:"Conversar no WhatsApp — ", visit_fb:"Visite nossa página no Facebook",
+foot_desc:"Máquinas de construção usadas — venda direta da fábrica, da China. Escavadeiras, carregadeiras de rodas, tratores de esteira, motoniveladoras, retroescavadeiras, caminhões basculantes, rolos compactadores e minicarregadeiras.",
+foot_dist:"Procuramos distribuidores para cooperação de longo prazo.",
+contact_us:"Fale conosco", categories_h:"Categorias", fb_link_text:"Used Machinery — Página de escavadeiras",
+spec_model:"Modelo", spec_type:"Tipo", spec_class:"Classe", spec_category:"Categoria",
+close_details:"Fechar detalhes", mail_btn:"✉ Envie um e-mail",
+contact_line:"WhatsApp: {n} · E-mail: {e}",
+wa_msg_generic:"Olá, tenho interesse nas suas máquinas usadas. Por favor, envie-me mais detalhes.",
+wa_msg_machine:"Olá, tenho interesse no modelo {name}. Por favor, envie-me mais detalhes.",
+mail_enquiry:"Consulta", mail_dist_subject:"Consulta de cooperação como distribuidor",
+cat_excavators:"Escavadeiras", cat_wheel_loaders:"Carregadeiras de rodas", cat_bulldozers:"Tratores de esteira", cat_motor_graders:"Motoniveladoras",
+cat_backhoe_loaders:"Retroescavadeiras", cat_dump_trucks:"Caminhões basculantes", cat_rollers:"Rolos compactadores", cat_skid_steers:"Minicarregadeiras", cat_howo_trucks:"Caminhões HOWO", howo_p:"Caminhões SINOTRUK HOWO, fornecidos diretamente da nossa fábrica de origem na China: o caminhão basculante TX 6×4 com caçamba em U (371/375 HP) para transporte pesado em minas e obras, e o cavalo mecânico pesado 6×4 (371/375/380 HP, Euro II/III, direção à esquerda) para transporte de longa distância com semirreboques padrão. Preços diretos de fábrica com serviço de exportação até o seu porto — procuramos distribuidores para cooperação de longo prazo.",
+nav_loaders:"Carregadeiras", nav_graders:"Niveladoras", nav_backhoes:"Retroescavadeiras", nav_skid:"Minicarregadeiras",
+stat_machines:"Máquinas", stat_categories:"Categorias", stat_brands:"Marcas", stat_languages:"Idiomas"},
+
+ar: {language:"اللغة", doc_title:"معدات مستعملة — بيع مباشر من المصنع",
+hero_kicker:"مصنع المصدر · الصين", hero_h1a:"معدات بناء مستعملة، ", hero_h1b:"مباشرة من المصنع",
+hero_p:"حفارات ولوادر وبلدوزرات مستعملة مفحوصة الجودة والمزيد — تُورَّد مباشرة من ساحة مصنعنا في الصين إلى الموانئ حول العالم.",
+hero_browse:"تصفح {n} آلة", btn_chat:"تحدث عبر واتساب", btn_fb_ours:"صفحتنا على فيسبوك",
+wa_us:"راسلنا عبر واتساب", follow_fb:"تابعنا على فيسبوك", email_label:"✉ البريد الإلكتروني:", email_word:"البريد الإلكتروني",
+about_h2:"عن مصنعنا",
+about_p1:"نحن <b>مصنع مصدر في الصين لمعدات البناء المستعملة</b> — الحفارات أولاً، بالإضافة إلى اللوادر ذات العجلات والبلدوزرات وممهدات الطرق واللوادر ذات الحفار الخلفي والشاحنات القلابة والمداحل واللوادر المدمجة. تُختار كل آلة وتُفحص في ساحتنا الخاصة قبل عرضها للتصدير.",
+about_p2:"الشراء من المصدر يعني <b>أسعار المصنع المباشرة</b> دون وسطاء، وجودة علامات تجارية موثوقة: Caterpillar وSANY وKomatsu وXCMG. أخبرنا بالموديل والكمية التي تحتاجها — يمكن ترتيب كميات مخصصة — وسنجهز الآلة والصور ومستندات التصدير إلى مينائك.",
+point1:"مصنع مصدر — بدون وسطاء، أسعار مباشرة من المصنع",
+point2:"فحص كامل للآلة وصور حقيقية من الساحة قبل الشحن",
+point3:"تغليف للتصدير وشحن منظم حتى مينائك",
+point4:"رد سريع عبر واتساب — أرسل إلينا أي موديل تبحث عنه",
+dist_h2a:"كن ", dist_h2b:"موزعاً لنا",
+dist_p:"نبحث عن موزعين في <b>أفريقيا وجنوب شرق آسيا ومناطق أخرى</b> لتعاون طويل الأمد. إذا كنت تبيع أو تؤجر معدات البناء في سوقك، تحدث معنا عن توريد منتظم بأسعار المصنع.",
+fb_page_btn:"صفحة فيسبوك", email_us_btn:"راسلنا بالبريد",
+featured_h2:"آلات مميزة", featured_note:"أكثر موديلاتنا طلباً — اضغط على أي آلة لعرض التفاصيل الكاملة والتحدث معنا مباشرة.",
+browse_h2:"تصفح حسب الفئة", browse_note:"{total} آلة في {cats} فئات. اختر فئة للانتقال إليها مباشرة.",
+machines_available:"{n} آلة متاحة", machines_count:"{n} آلة",
+chip_all:"كل الآلات", chip_dist:"الموزعون",
+search_ph:"ابحث عن موديل — مثال: 336D أو SY215C أو PC200…",
+noresults_1:"لا توجد آلات تطابق بحثك. جرّب موديلاً آخر، أو ", noresults_link:"اسألنا عبر واتساب", noresults_2:" — فقد تكون متوفرة في ساحتنا.",
+view_details:"عرض التفاصيل ←", view_details_of:"عرض تفاصيل",
+photo_req:"الصورة عند الطلب", ask_wa:"اسألنا عبر واتساب", modal_photo_sub:"اسألنا عبر واتساب وسنرسل إليك صوراً حقيقية من الساحة",
+wanwa_b:"المجموعة", wanwa_collection:"مجموعة توريد المصنع", wanwa_stat_catalog:"الكتالوج", wanwa_browse:"تصفح الفئات",
+wanwa_p:"تشكيلة توريد من المصنع عبر Wanwa Machinery — حفارات ولوادر ذات حفار خلفي وممهدات طرق ولوادر ذات عجلات وبلدوزرات وشاحنات قلابة ومداحل ولوادر مدمجة. Wanwa هي المصنع المورّد وليست علامة تجارية للآلات: كل آلة موسومة بصانعها وموديلها الحقيقيين، وكل موديل مدرج في الفئات أعلاه. الصور الموسومة كصور مرجعية تُظهر الموديل — اطلب منا عبر واتساب صور الوحدة الفعلية والكتالوج الكامل للمصنع.", wanwa_a:"توريد المصنع ", nav_factory:"توريد المصنع", ref_badge:"صورة مرجعية", ref_note:"صورة مرجعية لهذا الموديل — راسلنا عبر واتساب للحصول على صور وفيديوهات للوحدة الفعلية.",
+dist2_h2a:"مطلوب موزعون — ", dist2_h2b:"أفريقيا · جنوب شرق آسيا · حول العالم",
+dist2_p:"نحن مصنع مصدر للحفارات المستعملة في الصين، نبيع بأسعار المصنع المباشرة. نرحب بالتجار والشركاء في أفريقيا وجنوب شرق آسيا أو أي منطقة أخرى للتواصل معنا من أجل تعاون طويل الأمد وتوريد منتظم للآلات.",
+chat_wa_prefix:"تحدث عبر واتساب — ", visit_fb:"زوروا صفحتنا على فيسبوك",
+foot_desc:"معدات بناء مستعملة — بيع مباشر من المصنع في الصين. حفارات ولوادر ذات عجلات وبلدوزرات وممهدات طرق ولوادر ذات حفار خلفي وشاحنات قلابة ومداحل ولوادر مدمجة.",
+foot_dist:"نبحث عن موزعين لتعاون طويل الأمد.",
+contact_us:"اتصل بنا", categories_h:"الفئات", fb_link_text:"Used Machinery — صفحة الحفارات",
+spec_model:"الموديل", spec_type:"النوع", spec_class:"الحجم", spec_category:"الفئة",
+close_details:"إغلاق التفاصيل", mail_btn:"✉ راسلنا بالبريد",
+contact_line:"واتساب: {n} · البريد الإلكتروني: {e}",
+wa_msg_generic:"مرحباً، أنا مهتم بمعداتكم المستعملة. يرجى إرسال مزيد من التفاصيل.",
+wa_msg_machine:"مرحباً، أنا مهتم بموديل {name}. يرجى إرسال مزيد من التفاصيل.",
+mail_enquiry:"استفسار", mail_dist_subject:"استفسار عن التعاون كموزع",
+cat_excavators:"الحفارات", cat_wheel_loaders:"اللوادر ذات العجلات", cat_bulldozers:"البلدوزرات", cat_motor_graders:"ممهدات الطرق",
+cat_backhoe_loaders:"اللوادر ذات الحفار الخلفي", cat_dump_trucks:"الشاحنات القلابة", cat_rollers:"المداحل", cat_skid_steers:"اللوادر المدمجة", cat_howo_trucks:"شاحنات HOWO", howo_p:"شاحنات SINOTRUK HOWO، تُورّد مباشرة من مصنعنا المصدر في الصين: الشاحنة القلابة TX 6×4 بصندوق على شكل U (371/375 حصان) للنقل الثقيل في المناجم ومواقع البناء، ووحدة الجرار الثقيلة 6×4 (371/375/380 حصان، Euro II/III، قيادة يسارية) للنقل لمسافات طويلة مع أنصاف المقطورات القياسية. أسعار مباشرة من المصنع مع خدمة تصدير حتى مينائك — نبحث عن موزعين لتعاون طويل الأمد.",
+nav_loaders:"اللوادر", nav_graders:"الممهدات", nav_backhoes:"اللودر الحفار", nav_skid:"اللوادر المدمجة",
+stat_machines:"آلة", stat_categories:"فئات", stat_brands:"علامات تجارية", stat_languages:"لغات"},
+
+id: {language:"Bahasa", doc_title:"Mesin Bekas — Penjualan Langsung dari Pabrik",
+hero_kicker:"Pabrik Sumber · Tiongkok", hero_h1a:"Mesin Konstruksi Bekas, ", hero_h1b:"Langsung dari Pabrik",
+hero_p:"Ekskavator, loader, buldozer bekas yang telah diperiksa kualitasnya, dan lainnya — dipasok langsung dari halaman pabrik kami di Tiongkok ke pelabuhan di seluruh dunia.",
+hero_browse:"Lihat {n} Mesin", btn_chat:"Chat di WhatsApp", btn_fb_ours:"Halaman Facebook Kami",
+wa_us:"Hubungi via WhatsApp", follow_fb:"Ikuti di Facebook", email_label:"✉ Email:", email_word:"Email",
+about_h2:"Tentang Pabrik Kami",
+about_p1:"Kami adalah <b>pabrik sumber mesin konstruksi bekas di Tiongkok</b> — utamanya ekskavator, ditambah wheel loader, buldozer, motor grader, backhoe loader, dump truck, roller, dan skid-steer loader. Setiap mesin dipilih dan diperiksa di halaman kami sendiri sebelum ditawarkan untuk ekspor.",
+about_p2:"Membeli dari sumbernya berarti <b>harga langsung dari pabrik</b> tanpa perantara, dan kualitas merek yang dapat Anda andalkan: Caterpillar, SANY, Komatsu, dan XCMG. Beri tahu kami model dan jumlah yang Anda butuhkan — jumlah khusus dapat diatur — dan kami akan menyiapkan mesin, foto, dan dokumen ekspor untuk pelabuhan Anda.",
+point1:"Pabrik sumber — tanpa perantara, harga langsung dari pabrik",
+point2:"Pemeriksaan mesin lengkap dan foto asli halaman sebelum pengiriman",
+point3:"Pengemasan ekspor dan pengiriman diatur sampai ke pelabuhan Anda",
+point4:"Balasan cepat di WhatsApp — kirimkan model apa pun yang Anda cari",
+dist_h2a:"Menjadi ", dist_h2b:"Distributor",
+dist_p:"Kami mencari distributor di <b>Afrika, Asia Tenggara, dan wilayah lainnya</b> untuk kerja sama jangka panjang. Jika Anda menjual atau menyewakan mesin konstruksi di pasar Anda, bicarakan dengan kami tentang pasokan rutin dengan harga pabrik.",
+fb_page_btn:"Halaman Facebook", email_us_btn:"Kirim Email",
+featured_h2:"Mesin Unggulan", featured_note:"Model kami yang paling banyak diminta — ketuk mesin mana pun untuk detail lengkap dan chat langsung dengan kami.",
+browse_h2:"Telusuri berdasarkan Kategori", browse_note:"{total} mesin dalam {cats} kategori. Pilih kategori untuk langsung menuju ke sana.",
+machines_available:"{n} mesin tersedia", machines_count:"{n} mesin",
+chip_all:"Semua Mesin", chip_dist:"Distributor",
+search_ph:"Cari model — mis. 336D, SY215C, PC200…",
+noresults_1:"Tidak ada mesin yang cocok dengan pencarian Anda. Coba model lain, atau ", noresults_link:"tanya kami di WhatsApp", noresults_2:" — mungkin tersedia di halaman kami.",
+view_details:"Lihat detail →", view_details_of:"Lihat detail",
+photo_req:"Foto berdasarkan permintaan", ask_wa:"Tanya kami di WhatsApp", modal_photo_sub:"Tanya kami di WhatsApp dan kami akan mengirim foto asli dari halaman",
+wanwa_b:"Koleksi", wanwa_collection:"Koleksi Pasokan Pabrik", wanwa_stat_catalog:"Katalog", wanwa_browse:"Lihat kategori",
+wanwa_p:"Rangkaian pasokan pabrik melalui Wanwa Machinery — ekskavator, backhoe loader, motor grader, wheel loader, buldozer, dump truck, roller, dan skid-steer loader. Wanwa adalah pabrik pemasok, bukan merek mesin: setiap mesin diberi label sesuai pabrikan dan model aslinya, dan setiap model tercantum di kategori di atas. Foto yang ditandai sebagai foto referensi menunjukkan modelnya — minta foto unit aslinya dan katalog pabrik lengkapnya lewat WhatsApp.", wanwa_a:"Pasokan Pabrik ", nav_factory:"Pasokan Pabrik", ref_badge:"Foto referensi", ref_note:"Foto referensi model ini — hubungi kami di WhatsApp untuk foto dan video unit aslinya.",
+dist2_h2a:"Dicari Distributor — ", dist2_h2b:"Afrika · Asia Tenggara · Seluruh Dunia",
+dist2_p:"Kami adalah pabrik sumber ekskavator bekas di Tiongkok, menjual dengan harga langsung dari pabrik. Dealer dan mitra di Afrika, Asia Tenggara, atau wilayah lain mana pun dipersilakan menghubungi kami untuk kerja sama jangka panjang dan pasokan mesin yang rutin.",
+chat_wa_prefix:"Chat di WhatsApp — ", visit_fb:"Kunjungi Halaman Facebook Kami",
+foot_desc:"Mesin konstruksi bekas — penjualan langsung dari pabrik di Tiongkok. Ekskavator, wheel loader, buldozer, motor grader, backhoe loader, dump truck, roller, dan skid-steer loader.",
+foot_dist:"Kami mencari distributor untuk kerja sama jangka panjang.",
+contact_us:"Hubungi Kami", categories_h:"Kategori", fb_link_text:"Used Machinery — Halaman Ekskavator",
+spec_model:"Model", spec_type:"Tipe", spec_class:"Kelas", spec_category:"Kategori",
+close_details:"Tutup detail", mail_btn:"✉ Kirim Email",
+contact_line:"WhatsApp: {n} · Email: {e}",
+wa_msg_generic:"Halo, saya tertarik dengan mesin bekas Anda. Tolong kirimkan detail lebih lanjut.",
+wa_msg_machine:"Halo, saya tertarik dengan {name}. Tolong kirimkan detail lebih lanjut.",
+mail_enquiry:"Pertanyaan", mail_dist_subject:"Pertanyaan kerja sama distributor",
+cat_excavators:"Ekskavator", cat_wheel_loaders:"Wheel Loader", cat_bulldozers:"Buldozer", cat_motor_graders:"Motor Grader",
+cat_backhoe_loaders:"Backhoe Loader", cat_dump_trucks:"Truk Dump", cat_rollers:"Roller", cat_skid_steers:"Skid-Steer Loader", cat_howo_trucks:"Truk HOWO", howo_p:"Truk SINOTRUK HOWO, dipasok langsung dari pabrik sumber kami di Tiongkok: truk dump TX 6×4 dengan bak berbentuk U (371/375 HP) untuk angkutan berat di tambang dan lokasi konstruksi, serta unit traktor berat 6×4 (371/375/380 HP, Euro II/III, setir kiri) untuk angkutan jarak jauh dengan semi-trailer standar. Harga langsung dari pabrik dengan layanan ekspor sampai ke pelabuhan Anda — kami mencari distributor untuk kerja sama jangka panjang.",
+nav_loaders:"Loader", nav_graders:"Grader", nav_backhoes:"Backhoe", nav_skid:"Skid-Steer",
+stat_machines:"Mesin", stat_categories:"Kategori", stat_brands:"Merek", stat_languages:"Bahasa"},
+
+zh: {language:"语言", doc_title:"二手工程机械 — 源头工厂直销",
+hero_kicker:"源头工厂 · 中国", hero_h1a:"二手工程机械，", hero_h1b:"工厂直销",
+hero_p:"经过严格质检的二手挖掘机、装载机、推土机等设备——从我们在中国的工厂场地直接供货，发往全球各大港口。",
+hero_browse:"浏览全部 {n} 台机器", btn_chat:"WhatsApp 聊天", btn_fb_ours:"我们的 Facebook 专页",
+wa_us:"WhatsApp 联系我们", follow_fb:"关注我们的 Facebook", email_label:"✉ 邮箱：", email_word:"邮箱",
+about_h2:"关于我们工厂",
+about_p1:"我们是<b>中国二手工程机械源头工厂</b>——主营挖掘机，另有轮式装载机、推土机、平地机、挖掘装载机、自卸车、压路机和滑移装载机。每台机器在出口前，都在自家场地经过挑选和检验。",
+about_p2:"从源头采购，就是<b>工厂直销价</b>、没有中间商，还有可靠的品牌品质：Caterpillar、SANY、Komatsu、XCMG。把您需要的型号和数量告诉我们——数量可按需求安排——我们会备好机器、照片和出口单证，发往您的港口。",
+point1:"源头工厂——没有中间商，工厂直销价",
+point2:"发货前整机检验，并提供场地实拍照片",
+point3:"出口包装和运输安排到您的港口",
+point4:"WhatsApp 快速回复——把您要找的型号发给我们",
+dist_h2a:"成为我们的", dist_h2b:"经销商",
+dist_p:"我们正在<b>非洲、东南亚及其他地区</b>寻找经销商，开展长期合作。如果您在当地市场销售或租赁工程机械，欢迎联系我们，谈长期稳定的工厂价供货。",
+fb_page_btn:"Facebook 专页", email_us_btn:"邮件联系",
+featured_h2:"主推机型", featured_note:"我们最受欢迎的型号——点开任意一台查看完整详情，直接和我们聊。",
+browse_h2:"按分类浏览", browse_note:"共 {total} 台机器、{cats} 个分类。点一个分类直接跳过去。",
+machines_available:"共 {n} 台", machines_count:"共 {n} 台",
+chip_all:"全部机器", chip_dist:"经销商",
+search_ph:"搜索型号——例如 336D、SY215C、PC200…",
+noresults_1:"没有找到符合的机器。换个型号试试，或者", noresults_link:"在 WhatsApp 上问我们", noresults_2:"——场地里可能正好有。",
+view_details:"查看详情 →", view_details_of:"查看详情：",
+photo_req:"图片可向我们索取", ask_wa:"WhatsApp 问我们", modal_photo_sub:"在 WhatsApp 上问我们，我们发场地实拍图",
+wanwa_b:"系列", wanwa_collection:"工厂供货系列", wanwa_stat_catalog:"产品目录", wanwa_browse:"浏览分类",
+wanwa_p:"通过万挖机械（Wanwa Machinery）工厂供货的系列——挖掘机、挖掘装载机、平地机、轮式装载机、推土机、自卸车、压路机和滑移装载机。万挖是供货工厂的名字，不是机器品牌：每台机器都按真实厂家和型号标注，每个型号都列在上面的分类里。标有“参考图片”的照片展示的是该型号的外观——在 WhatsApp 上联系我们，获取实车照片和完整工厂目录。", wanwa_a:"工厂供货", nav_factory:"工厂供货", ref_badge:"参考图片", ref_note:"此图为该型号参考图片——在 WhatsApp 上联系我们，获取实车照片和视频。",
+dist2_h2a:"诚招经销商 — ", dist2_h2b:"非洲 · 东南亚 · 全球",
+dist2_p:"我们是中国二手挖掘机源头工厂，工厂直销价。欢迎非洲、东南亚及世界其他地区的经销商和合作伙伴联系我们，长期合作、稳定供货。",
+chat_wa_prefix:"WhatsApp 聊天 — ", visit_fb:"访问我们的 Facebook 专页",
+foot_desc:"二手工程机械——中国源头工厂直销。挖掘机、轮式装载机、推土机、平地机、挖掘装载机、自卸车、压路机、滑移装载机。",
+foot_dist:"我们正在寻找经销商，开展长期合作。",
+contact_us:"联系我们", categories_h:"分类", fb_link_text:"Used Machinery — 挖掘机专页",
+spec_model:"型号", spec_type:"类型", spec_class:"级别", spec_category:"分类",
+close_details:"关闭详情", mail_btn:"✉ 发邮件",
+contact_line:"WhatsApp：{n} · 邮箱：{e}",
+wa_msg_generic:"您好，我对你们的二手工程机械感兴趣，请发更多详情给我。",
+wa_msg_machine:"您好，我对 {name} 感兴趣，请发更多详情给我。",
+mail_enquiry:"咨询", mail_dist_subject:"经销商合作咨询",
+cat_excavators:"挖掘机", cat_wheel_loaders:"轮式装载机", cat_bulldozers:"推土机", cat_motor_graders:"平地机",
+cat_backhoe_loaders:"挖掘装载机", cat_dump_trucks:"自卸车", cat_rollers:"压路机", cat_skid_steers:"滑移装载机", cat_howo_trucks:"豪沃卡车", howo_p:"中国重汽豪沃（SINOTRUK HOWO）卡车，由我们中国源头工厂直接供货：TX 6×4 自卸车，U 型货箱，371/375 马力，专为矿山和工地重载运输打造；6×4 重体牵引车，371/375/380 马力，国二/国三排放，左舵，可搭配标准半挂车做长途运输。工厂直销价，出口服务到您的港口——现诚招经销商，期待长期合作。",
+nav_loaders:"装载机", nav_graders:"平地机", nav_backhoes:"挖掘装载机", nav_skid:"滑移装载机",
+stat_machines:"台机器", stat_categories:"个分类", stat_brands:"个品牌", stat_languages:"种语言"}
+};
+
+/* machine type names per language (model names and numbers never change) */
+var TYPE_T = {
+fr:{"Excavator":"Excavatrice","Wheel loader":"Chargeuse sur pneus","Bulldozer":"Bulldozer","Motor grader":"Niveleuse","Backhoe loader":"Tractopelle","Dump truck":"Camion-benne","Roller":"Rouleau compacteur","Skid-steer loader":"Chargeuse compacte","Tractor truck":"Tracteur routier"},
+es:{"Excavator":"Excavadora","Wheel loader":"Cargadora de ruedas","Bulldozer":"Topadora","Motor grader":"Motoniveladora","Backhoe loader":"Retroexcavadora","Dump truck":"Camión volquete","Roller":"Rodillo compactador","Skid-steer loader":"Minicargadora","Tractor truck":"Camión tractor"},
+pt:{"Excavator":"Escavadeira","Wheel loader":"Carregadeira de rodas","Bulldozer":"Trator de esteira","Motor grader":"Motoniveladora","Backhoe loader":"Retroescavadeira","Dump truck":"Caminhão basculante","Roller":"Rolo compactador","Skid-steer loader":"Minicarregadeira","Tractor truck":"Caminhão trator"},
+ar:{"Excavator":"حفارة","Wheel loader":"لودر","Bulldozer":"بلدوزر","Motor grader":"ممهدة طرق","Backhoe loader":"لودر حفار","Dump truck":"شاحنة قلابة","Roller":"مدحلة","Skid-steer loader":"لودر مدمج","Tractor truck":"شاحنة جرار"},
+id:{"Excavator":"Ekskavator","Wheel loader":"Wheel loader","Bulldozer":"Buldozer","Motor grader":"Motor grader","Backhoe loader":"Backhoe loader","Dump truck":"Truk dump","Roller":"Roller pemadat","Skid-steer loader":"Skid-steer loader","Tractor truck":"Truk traktor"},
+zh:{"Excavator":"挖掘机","Wheel loader":"轮式装载机","Bulldozer":"推土机","Motor grader":"平地机","Backhoe loader":"挖掘装载机","Dump truck":"自卸车","Roller":"压路机","Skid-steer loader":"滑移装载机","Tractor truck":"牵引车"}};
+
+/* spec words inside class strings (numbers and units stay as they are) */
+var CLS_T = {
+fr:{"rated load":"charge nominale","cutting width":"largeur de coupe","bucket":"godet","U-shaped cargo box":"benne en U","Left-hand drive":"conduite à gauche"},
+es:{"rated load":"carga nominal","cutting width":"ancho de corte","bucket":"cucharón","U-shaped cargo box":"caja en U","Left-hand drive":"volante a la izquierda"},
+pt:{"rated load":"carga nominal","cutting width":"largura de corte","bucket":"caçamba","U-shaped cargo box":"caçamba em U","Left-hand drive":"direção à esquerda"},
+ar:{"rated load":"الحمولة المقدرة","cutting width":"عرض القطع","bucket":"القادوس","U-shaped cargo box":"صندوق على شكل U","Left-hand drive":"قيادة يسارية"},
+id:{"rated load":"beban nominal","cutting width":"lebar potong","U-shaped cargo box":"bak berbentuk U","Left-hand drive":"setir kiri"},
+zh:{"rated load":"额定载荷","cutting width":"切割宽度","bucket":"铲斗","U-shaped cargo box":"U 型货箱","Left-hand drive":"左舵","Euro II/III":"国二/国三"}};
+
+var CATKEY = {"Excavators":"cat_excavators","Wheel Loaders":"cat_wheel_loaders","Bulldozers":"cat_bulldozers","Motor Graders":"cat_motor_graders","Backhoe Loaders":"cat_backhoe_loaders","Dump Trucks":"cat_dump_trucks","Rollers":"cat_rollers","Skid-Steer Loaders":"cat_skid_steers","HOWO Trucks":"cat_howo_trucks"};
+var CATKEY_BY_ID = {"excavators":"cat_excavators","wheel-loaders":"cat_wheel_loaders","bulldozers":"cat_bulldozers","motor-graders":"cat_motor_graders","backhoe-loaders":"cat_backhoe_loaders","dump-trucks":"cat_dump_trucks","rollers":"cat_rollers","skid-steers":"cat_skid_steers","howo-trucks":"cat_howo_trucks"};
+var curLang = "en";
+
+function trType(en){ var m = TYPE_T[curLang]; return (m && m[en]) || en; }
+function trCat(en){ var k = CATKEY[en]; return k ? I18N[curLang][k] : en; }
+function trCls(s){ if(!s) return s; var m = CLS_T[curLang]; if(!m) return s; for(var k in m){ s = s.split(k).join(m[k]); } return s; }
+function setSplit(id, a, b){ var el = document.getElementById(id); if(!el) return; if(el.childNodes[0]) el.childNodes[0].textContent = a; var sp = el.querySelector("span"); if(sp) sp.textContent = b; }
+
+function applyLang(lang){
+  if(!I18N[lang]) lang = "en";
+  curLang = lang;
+  var L = I18N[lang];
+  var html = document.documentElement;
+  html.lang = lang;
+  html.dir = (lang === "ar") ? "rtl" : "ltr";
+  document.title = L.doc_title;
+  var sel = document.getElementById("langSel");
+  sel.value = lang;
+  sel.setAttribute("aria-label", L.language);
+
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var v = L[el.getAttribute("data-i18n")];
+    if(v != null) el.innerHTML = v;
+  });
+
+  setSplit("heroH1", L.hero_h1a, L.hero_h1b);
+  setSplit("distH2", L.dist_h2a, L.dist_h2b);
+  setSplit("dist2H2", L.dist2_h2a, L.dist2_h2b);
+  var w = document.getElementById("wanwaH2");
+  if(w){ if(w.childNodes[0]) w.childNodes[0].textContent = L.wanwa_a; var wsp = w.querySelector("span"); if(wsp) wsp.textContent = L.wanwa_b; }
+
+  var total = Object.keys(DETAILS).length;
+  document.getElementById("browseBtn").textContent = L.hero_browse.replace("{n}", total);
+  var catCount = document.querySelectorAll(".cat-section .cat-head").length;
+  document.getElementById("browseNote").textContent = L.browse_note.replace("{total}", total).replace("{cats}", catCount);
+  document.getElementById("waNumber").textContent = L.contact_line.replace("{n}", "+86 139 2340 2911").replace("{e}", "quangkhaitq1@gmail.com");
+
+  /* machine cards: translate type, spec words, details link, photo placeholder */
+  document.querySelectorAll(".card").forEach(function(card){
+    var t = card.querySelector(".type");
+    if(t){ if(!t.dataset.en) t.dataset.en = t.textContent; t.textContent = trType(t.dataset.en); }
+    var c = card.querySelector(".cls");
+    if(c){ if(!c.dataset.en) c.dataset.en = c.textContent; c.textContent = trCls(c.dataset.en); }
+    var dl = card.querySelector(".details-link"); if(dl) dl.textContent = L.view_details;
+    var rb = card.querySelector("[data-ref-badge]"); if(rb) rb.textContent = L.ref_badge;
+    var nt = card.querySelector(".nophoto-title"); if(nt) nt.textContent = L.photo_req;
+    var ns = card.querySelector(".nophoto-sub"); if(ns) ns.textContent = L.ask_wa;
+    var h3 = card.querySelector("h3");
+    var btn = card.querySelector(".card-open");
+    if(btn && h3) btn.setAttribute("aria-label", L.view_details_of + " " + h3.textContent);
+  });
+
+  /* category counts */
+  document.querySelectorAll(".cat-section").forEach(function(sec){
+    var c = sec.querySelector(".count"); if(!c) return;
+    if(!c.dataset.n) c.dataset.n = parseInt(c.textContent, 10);
+    c.textContent = L.machines_count.replace("{n}", c.dataset.n);
+  });
+  document.querySelectorAll(".cat-card p").forEach(function(p){
+    if(!p.dataset.n) p.dataset.n = parseInt(p.textContent, 10);
+    p.textContent = L.machines_available.replace("{n}", p.dataset.n);
+  });
+
+  /* filter chips */
+  document.querySelectorAll("#chips .chip").forEach(function(chip){
+    var target = chip.getAttribute("data-target");
+    if(target === "top"){ chip.textContent = L.chip_all; return; }
+    if(target === "wanwa"){ chip.textContent = L.nav_factory; return; }
+    if(target === "distributor"){ chip.textContent = L.chip_dist; return; }
+    var sec = document.getElementById(target);
+    var cntEl = sec ? sec.querySelector(".count") : null;
+    var cnt = cntEl && cntEl.dataset.n ? cntEl.dataset.n : "";
+    var key = CATKEY_BY_ID[target];
+    chip.textContent = (key ? L[key] : target) + (cnt ? " (" + cnt + ")" : "");
+  });
+
+  /* search box */
+  var si = document.getElementById("search");
+  si.placeholder = L.search_ph;
+  si.setAttribute("aria-label", L.search_ph);
+
+  /* generic WhatsApp links: prefilled message follows the language */
+  var genMsg = encodeURIComponent(L.wa_msg_generic);
+  document.querySelectorAll('a[href^="https://wa.me/8613923402911?text="]').forEach(function(a){
+    if(a.id === "modalWa") return;
+    a.href = "https://wa.me/8613923402911?text=" + genMsg;
+  });
+
+  /* distributor email button subject */
+  var dm = document.getElementById("distMailBtn");
+  if(dm) dm.href = "mailto:quangkhaitq1@gmail.com?subject=" + encodeURIComponent(L.mail_dist_subject);
+  document.getElementById("modalClose").setAttribute("aria-label", L.close_details);
+}
+
+document.getElementById("langSel").addEventListener("change", function(){ applyLang(this.value); });
+applyLang("en");
+</script>
+
+</body>
+</html>
